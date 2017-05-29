@@ -1,1 +1,2 @@
-A blank page!
+### What is LaDD?
+LaDD ("Lane Detection Device") is a Python package that combines image processing, an OBD and Piezo buzzer interface, and a user interface that together provides a complete lane detection and warning system that is intended to be portable across different hardware setups. In short, with access to the proper physical tools and a portable computer able to use them, LaDD is, in a software-sense, a free, open source alternative to proprietary software tied to likewise proprietary, expensive, and difficult-to-set-up hardware. To understand in minute detail the history of LaDD, how LaDD works, and how you can use LaDD, read on!
