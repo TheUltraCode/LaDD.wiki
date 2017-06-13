@@ -1,4 +1,3 @@
-### How to Use LaDD
 #### Required Hardware
 LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
 * Raspberry Pi 3 Model B
@@ -33,6 +32,7 @@ Note: The last two parts in the list immediately above are used to keep the Rasp
 
 to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension board, and the OBD-II UART board bolted to the extension board.
 
+---
 #### Initial Assembly
 #### Software Setup
 #### Final Assembly
