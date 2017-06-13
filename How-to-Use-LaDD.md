@@ -11,7 +11,6 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
 * SparkFun OBD-II to DB9 Cable ([[https://www.sparkfun.com/products/10087]])
 * RAMMount RAM Twist-Lock™ Suction Cup Mount with 1/4-20 Camera Threaded Adapter ([[http://www.rammount.com/part/RAM-B-224-1-366U]])
-* Washers (big enough to fit over a 1/4 screw) (Quantity: 2)
 * USB(Type A)-to-Micro-USB cable
 * In-car 5 V cigarrette lighter USB (Type A) charger
 
