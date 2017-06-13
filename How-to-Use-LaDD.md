@@ -20,9 +20,9 @@ Note: If the RAMMount mount above does not already come with one, you will need 
 * Adafruit 1/4" to 1/4" Screw Adapter ([[https://www.adafruit.com/product/2632]])
 although on without a central "block" would probably be better if could find one.
 
-However, this list excludes all of the parts used on what was called the "extension board" (designed by fellow teammate John "Trey" Foreman and printed by OSH Park), which had three functions: one, take the power from a cigarrette-lighter barrel-jack cable and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it.
+However, this list excludes all of the parts used on what was called the "extension board" (designed by fellow teammate John "Trey" Foreman and printed by OSH Park), which had three functions: one, take the power from a cigarrette-lighter barrel-jack cable and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it. Such a list of those additional parts might be put up in this wiki at a latter date.
 
-Also note that I am only listing parts to use LaDD as a whole *in-vehicle*, not just using the Raspberry Pi 3 relatively alone. To use the Raspberry Pi 3 outside of a vehicle environment to get the whole thing set up, I would suggest these parts:
+Also note that I am only listing parts LaDD as a whole uses *in-vehicle*, not just using the Raspberry Pi 3 alone. To use the Raspberry Pi 3 outside of a vehicle environment to get the whole thing set up, I would suggest these parts:
 * Usual computer parts (Monitor, USB keyboard and mouse)
 * Wall-outlet 5 V USB (Type A) charger
 * M2.5 Male-Female Threaded Hex Standoff (Quantity: 4) ([[https://www.mcmaster.com/#93655A008]])
