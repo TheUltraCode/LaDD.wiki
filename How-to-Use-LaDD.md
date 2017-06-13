@@ -20,7 +20,7 @@ Note: If the RAMMount mount above does not already come with one, you will need 
 * Adafruit 1/4" to 1/4" Screw Adapter ([[https://www.adafruit.com/product/2632]])
 although on without a central "block" would probably be better if could find one.
 
-However, this list excludes all of the parts used to make what was called the "extension board," which had three functions: one, take the power from a cigarrette-lighter barrel-jack cable and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it.
+However, this list excludes all of the parts used on what was called the "extension board" (designed by fellow teammate John "Trey" Foreman and printed by OSH Park), which had three functions: one, take the power from a cigarrette-lighter barrel-jack cable and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it.
 
 Also note that I am only listing parts to use LaDD as a whole *in-vehicle*, not just using the Raspberry Pi 3 relatively alone. To use the Raspberry Pi 3 outside of a vehicle environment to get the whole thing set up, I would suggest these parts:
 * Usual computer parts (Monitor, USB keyboard and mouse)
@@ -28,7 +28,7 @@ Also note that I am only listing parts to use LaDD as a whole *in-vehicle*, not 
 * M2.5 Male-Female Threaded Hex Standoff (Quantity: 4) ([[https://www.mcmaster.com/#93655A008]])
 * M2.5 Steel Hex Nut (Quantity: 4) ([[https://www.mcmaster.com/#90592A006]])
 
-Note: the last two parts in the list immediately above are used to keep the Raspberry Pi 3 above the surface it is above. We used, in addition to the following:
+Note: The last two parts in the list immediately above are used to keep the Raspberry Pi 3 above the surface it is on. We used them, in addition to the following:
 * M2.5 18-8 Stainless Steel Phillips Rounded Head Screws ([[https://www.mcmaster.com/#92000A102]])
 
 to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension board, and the OBD-II UART board bolted to the extension board.
