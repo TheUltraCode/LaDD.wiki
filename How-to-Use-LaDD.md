@@ -16,6 +16,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 
 Note: If the RAMMount mount above does not already come with one, you will need to get a 1/4"-to-1/4" screw. We borrowed one for the competition that did not come with one, so we had to by such a screw, which, because of its length, we also  put two washers onto the screw before we attached the Raspberry Pi Camera case (with the Raspberry Pi Camera V2 inside) to it so that the screw would not touch the camera board itself through the case. Although we did not use it ourselves, Adafruit sells such a screw as a "screw adapter":
 * Adafruit 1/4" to 1/4" Screw Adapter ([[https://www.adafruit.com/product/2632]])
+
 although on without a central "block" would probably be better if could find one.
 
 However, this list excludes all of the parts used on what was called the "extension board" (designed by fellow teammate John "Trey" Foreman and printed by OSH Park), which had three functions: one, take the power from a cigarrette-lighter barrel-jack charger and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it. Such a list of those additional parts might be put up in this wiki at a latter date.
