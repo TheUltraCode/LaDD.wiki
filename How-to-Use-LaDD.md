@@ -12,8 +12,11 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
 * SparkFun OBD-II to DB9 Cable ([[https://www.sparkfun.com/products/10087]])
 * RAMMount RAM Twist-Lock™ Suction Cup Mount with 1/4-20 Camera Threaded Adapter ([[http://www.rammount.com/part/RAM-B-224-1-366U]])
+* Washers (big enough to fit over a 1/4 screw) (Quantity: 2)
 * USB(Type A)-to-Micro-USB cable
 * In-car 5 V cigarrette lighter USB (Type A) charger
+
+\*\*Note: 
 
 However, this list excludes all of the parts used to make what was called the "extension board," which had three functions: one, take the power from a cigarrette-lighter barrel-jack cable and "clean it" for it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it.
 
