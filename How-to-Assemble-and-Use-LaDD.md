@@ -14,6 +14,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
 * SparkFun OBD-II to DB9 Cable ([[https://www.sparkfun.com/products/10087]])
 * RAMMount RAM Twist-Lock™ Suction Cup Mount with 1/4-20 Camera Threaded Adapter ([[http://www.rammount.com/part/RAM-B-224-1-366U]])
+* (Potentially) Washers (Quantity: >=2)
 * USB(Type A)-to-Micro-USB cable
 * In-car 5 V cigarrette lighter USB (Type A) charger
 
@@ -64,7 +65,13 @@ Now, for some soldering! Prepare the soldering kit by getting the needle warmed 
 
 We are almost done with soldering! All that needs to be done now is to solder the other end of those wires to the Piezo buzzer. If I am correct, it does not matter which wire you attach to which "end" of the Piezo buzzer, just that each wire has its own end.
 
-Once you have soldered the Piezo buzzer to the wires, and the wires to the touchscreen, you are done with soldering! I would not suggest putting the touchscreen onto the Raspberry Pi 3 yet, although I do not know of any possible problems it could cause while setting up the Pi. It's not necessary yet, so you do not need to do it yet. However, when you choose to attach the touchscreen, make sure to loop the wires and the Piezo buzzer out from under the touchscreen (with the wires going between the GPIO pin group and the USB ports on the Raspberry Pi 3, for example).
+Once you have soldered the Piezo buzzer to the wires, and the wires to the touchscreen, you are done with soldering! I would not suggest putting the touchscreen onto the Raspberry Pi 3 yet, although I do not know of any possible problems it could cause while setting up the Pi. It's not necessary yet, so you do not need to do it yet. However, when you choose to attach the touchscreen, make sure to loop the wires and the Piezo buzzer out from under the touchscreen (with the wires going between the GPIO pin group and the USB ports on the Raspberry Pi 3, if the wires face inwards towards the center of the touchscreen, for example). Also, when you do attach the touchscreen, we recommend "putting" the ribbon cable for the Pi Camera between the USB + Ethernet ports on the Raspberry Pi 3 and the touchscreen, so that the cable seems as though it is "coming out" from above the USB + Ethernet ports.
+
+#### Step 4: Put Pi Camera into Its Case and Attach Case to RAMMount
+
+This is another easy step, and the last of the "Initial Assembly" steps. First, if the RAMMount mount did not come with a 1/4"-threaded screw already, screw on the one you bought onto the RAMMount mount, then screw on the Pi Camera Case onto the mount's screw. If the screw comes all the way through 
+
+Then, place the Pi Camera board into the Adafruit Pi Camera Case and snap the halves of the case together. Obviously, make sure the lens side of the Pi Camera is facing the clear side of the case with the small hole meant for the Pi Camera lens and not the 1/4"-threaded-hole side.
 
 ---
 ### Software Setup
