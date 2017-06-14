@@ -67,7 +67,7 @@ We are almost done with soldering! All that needs to be done now is to solder th
 
 Once you have soldered the Piezo buzzer to the wires, and the wires to the touchscreen, you are done with soldering! I would not suggest putting the touchscreen onto the Raspberry Pi 3 yet, although I do not know of any possible problems it could cause while setting up the Pi. It's not necessary yet, so you do not need to do it yet. However, when you choose to attach the touchscreen, make sure to loop the wires and the Piezo buzzer out from under the touchscreen (with the wires going between the GPIO pin group and the USB ports on the Raspberry Pi 3, if the wires face inwards towards the center of the touchscreen, for example). Also, when you do attach the touchscreen, we recommend "putting" the ribbon cable for the Pi Camera between the USB + Ethernet ports on the Raspberry Pi 3 and the touchscreen, so that the cable seems as though it is "coming out" from above the USB + Ethernet ports.
 
-#### Step 4: Put Pi Camera into Its Case and Attach Case to RAMMount
+#### Step 4: Put Pi Camera into Its Case and Attach Case to the RAMMount Mount
 
 This is another easy step, and the last of the "Initial Assembly" steps. First, if the RAMMount mount did not come with a 1/4"-threaded screw already, screw on the one you bought onto the RAMMount mount, then screw on the Pi Camera Case onto the mount's screw. If the screw comes all the way through the case's 1/4"-threaded hole, then remove the case from the screw and keep adding washers before the case until the mount's screw does not "enter" into the case after reattaching it. Once enough washers have been added, screw on the case tightly for the last time.
 
