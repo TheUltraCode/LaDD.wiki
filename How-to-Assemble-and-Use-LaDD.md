@@ -69,9 +69,11 @@ Once you have soldered the Piezo buzzer to the wires, and the wires to the touch
 
 #### Step 4: Put Pi Camera into Its Case and Attach Case to RAMMount
 
-This is another easy step, and the last of the "Initial Assembly" steps. First, if the RAMMount mount did not come with a 1/4"-threaded screw already, screw on the one you bought onto the RAMMount mount, then screw on the Pi Camera Case onto the mount's screw. If the screw comes all the way through 
+This is another easy step, and the last of the "Initial Assembly" steps. First, if the RAMMount mount did not come with a 1/4"-threaded screw already, screw on the one you bought onto the RAMMount mount, then screw on the Pi Camera Case onto the mount's screw. If the screw comes all the way through the case's 1/4"-threaded hole, then remove the case from the screw and keep adding washers before the case until the mount's screw does not "enter" into the case after reattaching it. Once enough washers have been added, screw on the case tightly for the last time.
 
-Then, place the Pi Camera board into the Adafruit Pi Camera Case and snap the halves of the case together. Obviously, make sure the lens side of the Pi Camera is facing the clear side of the case with the small hole meant for the Pi Camera lens and not the 1/4"-threaded-hole side.
+After that, place the Pi Camera board into the Adafruit Pi Camera Case and snap the halves of the case together. Obviously, make sure the lens side of the Pi Camera is facing the clear side of the case with the small hole meant for the Pi Camera lens and not the 1/4"-threaded-hole side.
+
+And that's it for the "Initial Assembly" phase. Next is dealing with the software-side of LaDD, which is a *lot* more difficult and longer to complete than this phase. Get ready to spend a day or two on the next phase.
 
 ---
 ### Software Setup
