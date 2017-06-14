@@ -55,9 +55,11 @@ Links:
 
 Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2-4" pair of electrical wires.
 
-Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is Adafruit's PiTFT page, the same one as above. Find the image displaying the back of the PiTFT touchscreen, which is most likely the fifth one in the selection available, and then click on it. These two pictures will help you complete this step.
+Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is Adafruit's PiTFT page, the same one as above. Find the image displaying the back of the PiTFT touchscreen with a quarter next to it, which is most likely the fifth one in the selection available, and then click on it. These two pictures will help you complete this step.
 
-Okay
+Okay, now that everything necessary is in reach, we can begin. First, take your PiTFT touchscreen you should have at hand and look at the naked 2X13 group of GPIO pins. As should be clearly seen in the image from the Adafruit page, there is a "1" in an obtuse triangle next to the #1 GPIO pin, which is located on the end of the 2X13 group next to the covered 2X20 group of GPIO pins. Locate that on your own touchscreen. Now that you have found it, refer to the Raspberry Pi Foundation's page and look at that "diagram" showing the "physical numbering" as well as the type of the GPIO pins of the 2X13 GPIO pin group. The pin denoted by the "1" next to the pin on the touchscreen is the "1" on the "diagram," the pin to the "right" of the # "1" pin on the touchscreen is the "2" pin, and so on. You should now be "oriented" with the layout of the GPIO pins on the touchscreen, as well as be able to find their "physical numbering" and their type (3.3/5 V, ground, or GPIO).
+
+
 
 ---
 ### Software Setup
