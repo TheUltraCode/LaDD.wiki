@@ -7,7 +7,8 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * Adafruit Flex Cable for Raspberry Pi Camera - 24" / 610mm (used to replace the smaller one that comes with the Raspberry Pi Camera V2) ([[https://www.adafruit.com/product/1731]])
 * Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]])
 * Piezo buzzer
-* 2-4" Pair of Electrical wires (plastic/rubber-insulated copper wire, etc.)
+* 2-4" Pair of electrical wires (plastic/rubber-insulated copper wire, etc.)
+* A dedicated wire stripper (or something that will work just as well)
 * A Soldering Kit
 * SparkFun OBD-II UART ([[https://www.sparkfun.com/products/9555]])
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
@@ -57,9 +58,11 @@ Okay, this step is the *most* intensive part of this hardware assembly phase of 
 
 Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is Adafruit's PiTFT page, the same one as above. Find the image displaying the back of the PiTFT touchscreen with a quarter next to it, which is most likely the fifth one in the selection available, and then click on it. These two pictures will help you complete this step.
 
-Okay, now that everything necessary is in reach, we can begin. First, take your PiTFT touchscreen you should have at hand and look at the naked 2X13 group of GPIO pins. As should be clearly seen in the image from the Adafruit page, there is a "1" in an obtuse triangle next to the #1 GPIO pin, which is located on the end of the 2X13 group next to the covered 2X20 group of GPIO pins. Locate that on your own touchscreen. Now that you have found it, refer to the Raspberry Pi Foundation's page and look at that "diagram" showing the "physical numbering" as well as the type of the GPIO pins of the 2X13 GPIO pin group. The pin denoted by the "1" next to the pin on the touchscreen is the "1" on the "diagram," the pin to the "right" of the # "1" pin on the touchscreen is the "2" pin, and so on. You should now be "oriented" with the layout of the GPIO pins on the touchscreen, as well as be able to find their "physical numbering" and their type (3.3/5 V, ground, or GPIO).
+Okay, now that everything necessary is in reach, we can begin. First, take your PiTFT touchscreen you should have at hand and look at the naked 2X13 group of GPIO pins. As should be clearly seen in the image from the Adafruit page, there is a "1" in an obtuse triangle next to the #1 GPIO pin, which is located on the end of the 2X13 group next to the covered 2X20 group of GPIO pins. Locate that on your own touchscreen. Now that you have found it, refer to the Raspberry Pi Foundation's page and look at that "diagram" showing the "physical numbering" as well as the type of the GPIO pins of the 2X13 GPIO pin group. The pin denoted by the "1" next to the pin on the touchscreen is the "1" on the "diagram," the pin "above" of the # "1" pin on the touchscreen is the "2" pin, and so on. You should now be "oriented" with the layout of the GPIO pins on the touchscreen, as well as be able to find their "physical numbering" and their type (3.3/5 V, ground, or GPIO).
 
-(Hold on, I noticed something troubling. Will finish this soon after confirming my suspicions)
+Now, for some soldering! Prepare the soldering kit by getting the needle warmed up and strip the pair of wires at both ends. With your materials ready, you need to find the GPIO pins to solder the wires to. Referencing the Raspberry Pi Foundation's page's "diagram," find the physical #"12" "yellow" "GPIO" pin, which, if you look at the other "diagram" based around GPIO numbers that you might have seen at the top of the page, is GPIO pin #18. Solder the end of one of the wires you have to *that* GPIO pin on the touchscreen, being careful not to accidentally "link" that pin with any of the others with solder. Next, find the physical #"14" "black" "ground" pin, which is in fact just to the "right" of physical #"12", the one that you just soldered one of the wires to. Solder the end of the other electrical wire to *that* ground pin, again being careful not to "link" pins with solder.
+
+We are almost done with soldering! All that needs to be done now is to solder the other end of those wires to the Piezo buzzer. If I am correct, it does not matter
 
 ---
 ### Software Setup
