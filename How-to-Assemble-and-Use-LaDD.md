@@ -1,4 +1,4 @@
-#### Required Hardware
+### Required Hardware
 LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
 * Raspberry Pi 3 Model B
 * Micro SD card (for the Raspberry Pi 3) (minimum requirement = ~8 GB; suggested maximum = 16 GB)
@@ -7,6 +7,8 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * Adafruit Flex Cable for Raspberry Pi Camera - 24" / 610mm (used to replace the smaller one that comes with the Raspberry Pi Camera V2) ([[https://www.adafruit.com/product/1731]])
 * Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]])
 * Piezo buzzer
+* Electrical wire (plastic/rubber-insulated copper wire, etc.)
+* A Soldering Kit
 * SparkFun OBD-II UART ([[https://www.sparkfun.com/products/9555]])
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
 * SparkFun OBD-II to DB9 Cable ([[https://www.sparkfun.com/products/10087]])
@@ -33,6 +35,18 @@ Note: The last two parts in the list immediately above are used to keep the Rasp
 to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension board, and the OBD-II UART board bolted to the extension board.
 
 ---
-#### Initial Assembly
-#### Software Setup
-#### Final Assembly
+### Initial Assembly
+With everything ready, it is now time to assemble the hardware of LaDD together.
+#### Step 1: Bolt Standoffs to Raspberry Pi 3
+
+This step is relatively easy to do: at each of the four mounting holes on the Raspberry Pi 3's board, insert the standoff through with the threaded side facing upward, then screw on the nut tightly, and your done.
+
+#### Step 2: Attach Longer Ribbon Cable to Pi Camera and Raspberry Pi 3
+
+Next, remove the standard-length cable from the Pi Camera V2 module if currently attached, and attach the longer Adafruit cable to it, then attach the cable to the Raspberry Pi 3's camera slot, which is the one between the audio jack and HDMI port.
+
+#### Step 3: 
+
+---
+### Software Setup
+### Final Assembly
