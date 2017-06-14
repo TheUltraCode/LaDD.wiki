@@ -7,7 +7,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * Adafruit Flex Cable for Raspberry Pi Camera - 24" / 610mm (used to replace the smaller one that comes with the Raspberry Pi Camera V2) ([[https://www.adafruit.com/product/1731]])
 * Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]])
 * Piezo buzzer
-* Electrical wire (plastic/rubber-insulated copper wire, etc.)
+* 2-4" Pair of Electrical wires (plastic/rubber-insulated copper wire, etc.)
 * A Soldering Kit
 * SparkFun OBD-II UART ([[https://www.sparkfun.com/products/9555]])
 * SparkFun FTDI Basic Breakout - 3.3 V ([[https://www.sparkfun.com/products/9873]])
@@ -45,7 +45,19 @@ This step is relatively easy to do: at each of the four mounting holes on the Ra
 
 Next, remove the standard-length cable from the Pi Camera V2 module if currently attached, and attach the longer Adafruit cable to it, then attach the cable to the Raspberry Pi 3's camera slot, which is the one between the audio jack and HDMI port.
 
-#### Step 3: 
+#### Step 3: Connect Piezo Buzzer to Adafruit PiTFT Touchscreen via Solder Connection
+
+Links:
+* Raspberry Pi Models A & B GPIO Setup [[https://www.raspberrypi.org/documentation/usage/gpio/]]
+* Picture of the Bottom of Adafruit's PiTFT Touchscreen ([[https://cdn-shop.adafruit.com/1200x900/2441-11.jpg]])
+
+\*\*\* WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR! \*\*\*
+
+Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2-4" pair of electrical wires.
+
+Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is from Adafruit's PiTFT page, displaying the back of the PiTFT touchscreen, so you could also find this picture by going to the touchscreen's link above. These two pictures will help you complete this step.
+
+Okay
 
 ---
 ### Software Setup
