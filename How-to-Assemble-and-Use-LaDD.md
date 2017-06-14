@@ -49,13 +49,13 @@ Next, remove the standard-length cable from the Pi Camera V2 module if currently
 
 Links:
 * Raspberry Pi Models A & B GPIO Setup [[https://www.raspberrypi.org/documentation/usage/gpio/]]
-* Picture of the Bottom of Adafruit's PiTFT Touchscreen ([[https://cdn-shop.adafruit.com/1200x900/2441-11.jpg]])
+* Picture of the Bottom of Adafruit's PiTFT Touchscreen ([[https://www.adafruit.com/product/2441]])
 
-\*\*\* WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR! \*\*\*
+**\*\*\* WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR! \*\*\***
 
 Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2-4" pair of electrical wires.
 
-Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is from Adafruit's PiTFT page, displaying the back of the PiTFT touchscreen, so you could also find this picture by going to the touchscreen's link above. These two pictures will help you complete this step.
+Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is Adafruit's PiTFT page, the same one as above. Find the image displaying the back of the PiTFT touchscreen, which is most likely the fifth one in the selection available, and then click on it. These two pictures will help you complete this step.
 
 Okay
 
