@@ -91,6 +91,6 @@ Depending on how you want to install Raspbian, there's the beginner friendly NOO
 
 Here is a helpful guide on preparing the SD card you have bought for LaDD for the installation process and how to install Raspbian on it ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
 
-
+After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following (ignoring the quotes): "sudo apt-get update && sudo apt-get upgrade -y". I would then suggest afterwards to reboot the Raspberry Pi 3, which you can do while still in the Terminal by running the command "sudo reboot".
 
 ### Final Assembly
