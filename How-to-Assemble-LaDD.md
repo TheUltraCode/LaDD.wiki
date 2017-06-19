@@ -91,6 +91,12 @@ Depending on how you want to install Raspbian, there's the beginner friendly NOO
 
 Here is a helpful guide on preparing the SD card you have bought for LaDD for the installation process and how to install Raspbian on it ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
 
-After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following (ignoring the quotes): "sudo apt-get update && sudo apt-get upgrade -y". I would then suggest afterwards to reboot the Raspberry Pi 3, which you can do while still in the Terminal by running the command "sudo reboot".
+After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following (ignoring the quotes): "sudo apt-get update && sudo apt-get upgrade -y". I would also, just in case it was not installed already, to install git, which will allow you to clone this repository. To do so, run "sudo apt-get install git git-core git-man -y" in the Terminal. I would then suggest afterwards to reboot the Raspberry Pi 3, which you can do while still in the Terminal by running the command "sudo reboot".
+
+Later on, after you have cloned this repository to your Raspberry Pi 3, if you want a script that automatically runs the "sudo apt-get update && sudo apt-get upgrade -y" command, located in this repository's "setup_files_for_LaDD" directory, there is an "update_everything.sh" script that you can execute in the terminal by either clicking on it and selecting "Execute in Terminal" (I recommend selecting this option instead of the "Execute" option), or by navigating to that directory in the Terminal and entering "./update_everything.sh".
+
+#### Step 2: Cloning This Repository
+
+This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update.
 
 ### Final Assembly
