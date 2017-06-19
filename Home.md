@@ -6,5 +6,5 @@ LaDD ("Lane Detection Device") is a Python package that combines image processin
 
 * [History of LaDD](https://github.com/TheUltraCode/LaDD/wiki/History-of-LaDD)
 * [How to Assemble LaDD](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-and-Use-LaDD)
-* [How to Use LaDD]()
+* [How to Use LaDD](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD)
 * [A Technical Breakdown of LaDD](https://github.com/TheUltraCode/LaDD/wiki/A-Technical-Breakdown-of-LaDD)
