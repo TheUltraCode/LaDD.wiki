@@ -1,4 +1,5 @@
 ### Required Hardware
+
 LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
 * Raspberry Pi 3 Model B
 * Micro SD card (for the Raspberry Pi 3) (minimum requirement = ~8 GB; suggested maximum = 16 GB)
@@ -38,7 +39,9 @@ to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension boar
 
 ---
 ### Initial Assembly
+
 With everything ready, it is now time to assemble the hardware of LaDD together.
+
 #### Step 1: Bolt Standoffs to Raspberry Pi 3
 
 This step is relatively easy to do: at each of the four mounting holes on the Raspberry Pi 3's board, insert the standoff through with the threaded side facing upward, then screw on the nut tightly, and your done.
@@ -77,4 +80,17 @@ And that's it for the "Initial Assembly" phase. Next is dealing with the softwar
 
 ---
 ### Software Setup
+
+Now moving on to getting LaDD's software up and running.
+
+#### Step 1: Installing the Raspbian OS
+
+For LaDD, we decided to use the Raspberry Pi Foundation's official OS, so the entire software setup phase and use is centered around this Linux distribution. You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup, nor that LaDD with will as it is intended to (although there is a pretty good chance it could). **Do not** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
+
+Depending on how you want to install Raspbian, there's the beginner friendly NOOBS installation image ([[https://www.raspberrypi.org/downloads/noobs/]]) and the plain Raspbian image ([[https://www.raspberrypi.org/downloads/raspbian/]]). For this project, I would highly recommend either the regular NOOBS image (which I believe is the same as the Raspbian PIXEL image) or the regular Raspbian PIXEL image itself, as they provide the complete Raspbian OS with plenty of extra tools and software and should make setting up LaDD easier. I am unsure of what the Raspbian Lite image leaves out exactly, and the NOOBS Lite image makes it so you have to pull a Raspbian image from the Internet, as it does not come with one, making installation of Raspbian a bit more complicated.
+
+Here is a helpful guide on preparing the SD card you have bought for LaDD for the installation process and how to install Raspbian on it ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
+
+
+
 ### Final Assembly
