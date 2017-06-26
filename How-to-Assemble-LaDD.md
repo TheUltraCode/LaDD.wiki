@@ -97,6 +97,18 @@ Later on, after you have cloned this repository to your Raspberry Pi 3, if you w
 
 #### Step 2: Cloning This Repository
 
-This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update.
+This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
+
+#### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel
+
+This step will enable the ability for the Adafruit Touchscreen to work on the Raspberry Pi 3. Before you begin this step, shutdown the Raspberry Pi 3, disconnect it from all power, and attach the touchscreen to the Pi. Then, turn back on the Raspberry Pi and prepare for an in depth and complicated setup.
+
+**Warning: to make this as painless as possible, do NOT restart the Raspberry Pi until I say so. Doing so may make this process a bit more difficult than it needs to be.**
+
+First, head over to this link ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/detailed-install]]); this website can also be navigated to by going over to the touchscreen's product page on Adafruit's website and clicking on that hyperlinked text that goes along the lines of "We've created a custom kernel package based...", then clicking on the "Detailed Installation" link on the side "list" of links. This is where the instructions to do the manual installation of the specialized kernel are located. Go ahead and begin the tutorial, and work your way until you get to the editing of the "/boot/config.txt" file. I would suggest to type "leafpad" instead of "nano" for those unfamiliar to nano where it asks you to type into the terminal "sudo nano /boot/config.txt", as leafpad is like Notepad in Windows. After opening "config.txt", scroll down to the bottom of the file, then enter the lines of text they tell you to enter. After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the terminal). For reference, I have provided the file that is on our original LaDD's Raspberry Pi 3 under the "example_files" directory in LaDD's repository that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option needs to be set to 270, as it is in our Pi's.
+
+Next, the instructions say to shutdown or reboot the Pi. Like I said earlier, *DO NOT*! Instead, skip ahead to the part where they are editing the "modules.conf" file in the "/etc/modules" directory. Open that file (either with leafpad or nano). Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera.
+
+#### Step 4: 
 
 ### Final Assembly
