@@ -115,7 +115,11 @@ This next part is just to provide the tools if you want to calibrate the touchsc
 
 Okay, we are now done with Adafruit's tutorial, but we are not done yet! You can read the other parts of it if you want. Note, though, that that tutorial was meant for I think their other touchscreen's for the Raspberry Pi 1, oddly enough, and doing that mostly remotely on a Windows computer (I think?). In short, you can look at the tutorial, but most of the things they state to do are just not necessary in our instance. However, the "HELP! (FAQ)" page is useful if you encounter problems with your touchscreen.
 
-There is just a little bit more left to do, so hang on!
+There are just three more things left to do, so hang on!
+
+First, navigate to the "/usr/share/X11/xorg.conf.d/" directory in the file explorer on the Pi. There should be a "40-libinput.conf" file. Either rename it to "40-libinput.conf.old" (as I have as shown under "example_files") and, if you want (I would suggest doing this *just* in case), move it to, say, your profile directory ("/home/*whatever-your-user's-name-is*/"), or, a more serious action to take (I would not suggest this), just delete the file. This file overrides other files that enables the touchscreen on boot time, so you *must* somehow disable or delete this file.
+
+Second
 
 #### Step 4: 
 
