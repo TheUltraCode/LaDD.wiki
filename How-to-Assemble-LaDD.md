@@ -99,7 +99,7 @@ Later on, after you have cloned this repository to your Raspberry Pi 3, if you w
 
 This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
 
-#### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel
+#### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
 
 This step will enable the ability for the Adafruit Touchscreen to work on the Raspberry Pi 3. Before you begin this step, shutdown the Raspberry Pi 3, disconnect it from all power, and attach the touchscreen to the Pi. Then, turn back on the Raspberry Pi and prepare for an in depth and complicated setup.
 
@@ -115,12 +115,16 @@ This next part is just to provide the tools if you want to calibrate the touchsc
 
 Okay, we are now done with Adafruit's tutorial, but we are not done yet! You can read the other parts of it if you want. Note, though, that that tutorial was meant for I think their other touchscreen's for the Raspberry Pi 1, oddly enough, and doing that mostly remotely on a Windows computer (I think?). In short, you can look at the tutorial, but most of the things they state to do are just not necessary in our instance. However, the "HELP! (FAQ)" page is useful if you encounter problems with your touchscreen.
 
-There are just three more things left to do, so hang on!
+There are just three more things left to do (in regards to the touchscreen), so hang on!
 
 First, navigate to the "/usr/share/X11/xorg.conf.d/" directory in the file explorer on the Pi. There should be a "40-libinput.conf" file. Either rename it to "40-libinput.conf.old" (as I have as shown under "example_files") and, if you want (I would suggest doing this *just* in case), move it to, say, your profile directory ("/home/*whatever-your-user's-name-is*/"), or, a more serious action to take (I would not suggest this), just delete the file. This file overrides other files that enables the touchscreen on boot time, so you *must* somehow disable or delete this file.
 
-Second
+Second, navigate to the "/usr/share/X11/xorg.conf.d/" directory, if it exists (if not, navigate to "/usr/share/", then to "X11/" if that exists, and if "X11/" does not create it, then create inside of "/usr/share/X11/" the directory "xorg.conf.d"). There, copy into it "99-fbdev(usr).conf" from the "example_files" directory in this repository that you have cloned already, and rename it to "99-fbdev.conf". This file gives you the ability to switch between having the Raspberry Pi 3 displaying, well, anything either on the display hooked up to its HDMI port, or on the Adafruit touchscreen. When the file exists as "99-fbdev.conf" when the Raspberry Pi 3 is booting, nothing is displayed on the touchscreen even as it still takes input and instead everything is displayed on the connected HDMI display, effectively making the touchscreen a touchpad. If "99-fbdev.conf" does not exist as "99-fbdev.conf" when the Pi is booting, then everything is displayed on the touchscreen, except only the booting screens being displayed on the HDMI display.
 
-#### Step 4: 
+Third and finally, we are going to take advantage of that "99-fbdev.conf" file's properties with a simple script that I have already created. Copy "change_display.sh" from the "setup_files_for_LaDD" directory in this repository onto your desktop. What this script does is rename the "99-fbdev.conf" file to "99-fbdev.conf.old" if it is currently named "99-fbdev.conf", or rename it to "99-fbdev.conf" if it is currently named "99-fbdev.conf.old", and then displays a message in a terminal window (if you choose to "Execute [It] in Terminal" when you double-click it) stating which display, upon reboot, that will display anything. Note that as of now, when you reboot the Pi for *all* of these changes (so many of them!) to take effect that you have just made, visual output is still routed to the connected HDMI port, so you do not need to run this file now. Whenever you want to take the Pi and assemble and use LaDD with it, run this file beforehand, and vice-versa.
+
+And ***NOW*** reboot the Pi. I believe everything should work as I expect to work, with the touchscreen kernel in place, and the touchscreen functioning. To truly test the touchscreen, run "change_display.sh", reboot, and try using the touchscreen. If it is not working as expected, run "change_display.sh" *with your mouse*, reboot, and edit the "99-calibration.conf"'s "Option "Calibration" " and "/boot/config.txt"'s "rotate" option until things work as expected, although, with what I have made you do, I hope you do not have to do this.
+
+#### Step 4: Downloading, Compiling, and Installing OpenCV
 
 ### Final Assembly
