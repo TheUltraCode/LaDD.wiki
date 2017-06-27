@@ -145,4 +145,7 @@ The latter one mentions as a first step to remove the OpenCV libraries (version 
 
 This step is unnecessary, but a nice feature to enable to have if you like to not have to hit the Num Lock button on your keypad on or not on your keyboard. You can find instructions on how to enable this feature in the "setting_up_numlock_at_boot.txt" file under "setup_files_for_LaDD". This feature was deemed necessary when earlier in the PA Governors STEM Challenge (the competition that spawned LaDD) when we originally planned to use a USB keypad and a 20x4 Adafruit monochrome character LCD screen for the user-interface/user-input, but with the inclusion of the Adafruit touchscreen, those other parts were not required any more and this feature not required anymore.
 
+And that is it for the "Software Setup" phase. Congratualtions for making it this far! There is one more phase before LaDD is complete and fully operationaly.
+
+---
 ### Final Assembly
