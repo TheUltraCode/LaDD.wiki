@@ -81,7 +81,7 @@ And that's it for the "Initial Assembly" phase. Next is dealing with the softwar
 ---
 ### Software Setup
 
-Now moving on to getting LaDD's software up and running.
+Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase. Also, **if you begin this phase's Step 3, make sure you complete it before doing anything else with your Raspberry Pi 3**.
 
 #### Step 1: Installing the Raspbian OS
 
