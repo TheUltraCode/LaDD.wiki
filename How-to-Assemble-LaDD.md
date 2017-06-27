@@ -99,6 +99,8 @@ Later on, after you have cloned this repository to your Raspberry Pi 3, if you w
 
 This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
 
+Whenever I refer to "this repository" later on in this lengthy tutorial, I am referring to the clone of this repository that you have made.
+
 #### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
 
 This step will enable the ability for the Adafruit Touchscreen to work on the Raspberry Pi 3. Before you begin this step, shutdown the Raspberry Pi 3, disconnect it from all power, and attach the touchscreen to the Pi. Then, turn back on the Raspberry Pi and prepare for an in depth and complicated setup.
@@ -127,6 +129,10 @@ And ***NOW*** reboot the Pi. I believe everything should work as I expect to wor
 
 #### Step 4: Downloading, Compiling, and Installing OpenCV
 
-With the touchscreen behind us, we can move on to 
+With the touchscreen behind us, we can move on to, as the name of this step says, "downloading" the source code, "compiling" it, and "installing OpenCV". I have tried to make this step as simple as possible. Go to the "setup_files_for_LaDD" directory in this repository and follow the instructions in the "SETUP_README.txt" file. I would *highly* suggest running in terminal *while in a terminal*. Open a terminal, navigate to the "setup..." directory, then run each file by typing "./*whatever-the-name-of-the-file-is*". This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
+
+Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compiled and installed, you can just run "update_OpenCV_source_code.sh" in the terminal, then run "build_and_install_OpenCV.sh".
+
+When you get to running the file "build_and_install_OpenCV.sh", I have it run just the "make" command without the "-j 4" flag option, because when I tried to run "-j4" (that is exactly how I was told to type in according to a tutorial that I used to compile and install OpenCV on our Raspberry Pi 3), it would produce errors, so instead of trying to leverage all four cores the Pi has to offer, I just ran "make" utilizing one of the Pi's core. I believe how you should type the flag option is "-j 4", not "-j4", but I have not tried it. If you want to try to speed up the build process of OpenCV from multiple hours using just the "make" command without the "-j" flag option to an hour or two, then open up the "build_and_install_OpenCV.sh" file and add " -j *number-of-cores-you-want-to-use-(e.g.4)*" after "make". Again, run this file in terminal while in one, so you can see any errors if they do arise.
 
 ### Final Assembly
