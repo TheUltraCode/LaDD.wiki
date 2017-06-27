@@ -135,4 +135,14 @@ Note that the OpenCV source code is being pulled from its GitHub's master branch
 
 When you get to running the file "build_and_install_OpenCV.sh", I have it run just the "make" command without the "-j 4" flag option, because when I tried to run "-j4" (that is exactly how I was told to type in according to a tutorial that I used to compile and install OpenCV on our Raspberry Pi 3), it would produce errors, so instead of trying to leverage all four cores the Pi has to offer, I just ran "make" utilizing one of the Pi's core. I believe how you should type the flag option is "-j 4", not "-j4", but I have not tried it. If you want to try to speed up the build process of OpenCV from multiple hours using just the "make" command without the "-j" flag option to an hour or two, then open up the "build_and_install_OpenCV.sh" file and add " -j *number-of-cores-you-want-to-use-(e.g.4)*" after "make". Again, run this file in terminal while in one, so you can see any errors if they do arise.
 
+The tutorials that I used to help me make these files are as follows:
+* [[http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/]]
+* [[http://pklab.net/index.php?lang=EN&id=392]]
+
+The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found", not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the "sudo apt-get remove libopencv*" command, not the "autoremove" one, as that removes packages that the package manager "thinks" are being used. I highly suggest just not running the "autoremove" one.
+
+#### Step 5 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
+
+This step is unnecessary, but a nice feature to enable to have if you like to not have to hit the Num Lock button on your keypad on or not on your keyboard. You can find instructions on how to enable this feature in the "setting_up_numlock_at_boot.txt" file under "setup_files_for_LaDD". This feature was deemed necessary when earlier in the PA Governors STEM Challenge (the competition that spawned LaDD) when we originally planned to use a USB keypad and a 20x4 Adafruit monochrome character LCD screen for the user-interface/user-input, but with the inclusion of the Adafruit touchscreen, those other parts were not required any more and this feature not required anymore.
+
 ### Final Assembly
