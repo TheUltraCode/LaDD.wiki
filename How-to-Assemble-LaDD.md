@@ -1,4 +1,4 @@
-### Required Hardware
+## Required Hardware
 
 LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
 * Raspberry Pi 3 Model B
@@ -38,19 +38,19 @@ Note: The last two parts in the list immediately above are used to keep the Rasp
 to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension board, and the OBD-II UART board bolted to the extension board.
 
 ---
-### Initial Assembly
+## Initial Assembly
 
 With everything ready, it is now time to assemble the hardware of LaDD together.
 
-#### Step 1: Bolt Standoffs to Raspberry Pi 3
+### Step 1: Bolt Standoffs to Raspberry Pi 3
 
 This step is relatively easy to do: at each of the four mounting holes on the Raspberry Pi 3's board, insert the standoff through with the threaded side facing upward, then screw on the nut tightly, and your done.
 
-#### Step 2: Attach Longer Ribbon Cable to Pi Camera and Raspberry Pi 3
+### Step 2: Attach Longer Ribbon Cable to Pi Camera and Raspberry Pi 3
 
 Next, remove the standard-length cable from the Pi Camera V2 module if currently attached, and attach the longer Adafruit cable to it, then attach the cable to the Raspberry Pi 3's camera slot, which is the one between the audio jack and HDMI port.
 
-#### Step 3: Connect Piezo Buzzer to Adafruit PiTFT Touchscreen via Solder Connection
+### Step 3: Connect Piezo Buzzer to Adafruit PiTFT Touchscreen via Solder Connection
 
 Links:
 * Raspberry Pi Models A & B GPIO Setup [[https://www.raspberrypi.org/documentation/usage/gpio/]]
@@ -70,7 +70,7 @@ We are almost done with soldering! All that needs to be done now is to solder th
 
 Once you have soldered the Piezo buzzer to the wires, and the wires to the touchscreen, you are done with soldering! I would not suggest putting the touchscreen onto the Raspberry Pi 3 yet, although I do not know of any possible problems it could cause while setting up the Pi. It's not necessary yet, so you do not need to do it yet. However, when you choose to attach the touchscreen, make sure to loop the wires and the Piezo buzzer out from under the touchscreen (with the wires going between the GPIO pin group and the USB ports on the Raspberry Pi 3, if the wires face inwards towards the center of the touchscreen, for example). Also, when you do attach the touchscreen, we recommend "putting" the ribbon cable for the Pi Camera between the USB + Ethernet ports on the Raspberry Pi 3 and the touchscreen, so that the cable seems as though it is "coming out" from above the USB + Ethernet ports.
 
-#### Step 4: Put Pi Camera into Its Case and Attach Case to the RAMMount Mount
+### Step 4: Put Pi Camera into Its Case and Attach Case to the RAMMount Mount
 
 This is another easy step, and the last of the "Initial Assembly" steps. First, if the RAMMount mount did not come with a 1/4"-threaded screw already, screw on the one you bought onto the RAMMount mount, then screw on the Pi Camera Case onto the mount's screw. If the screw comes all the way through the case's 1/4"-threaded hole, then remove the case from the screw and keep adding washers before the case until the mount's screw does not "enter" into the case after reattaching it. Once enough washers have been added, screw on the case tightly for the last time.
 
@@ -79,11 +79,11 @@ After that, place the Pi Camera board into the Adafruit Pi Camera Case and snap 
 And that's it for the "Initial Assembly" phase. Next is dealing with the software-side of LaDD, which is a *lot* more difficult and longer to complete than this phase. Get ready to spend a day or two on the next phase.
 
 ---
-### Software Setup
+## Software Setup
 
 Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase. Also, **if you begin this phase's Step 3, make sure you complete it before doing anything else with your Raspberry Pi 3**.
 
-#### Step 1: Installing the Raspbian OS
+### Step 1: Installing the Raspbian OS
 
 For LaDD, we decided to use the Raspberry Pi Foundation's official OS, so the entire software setup phase and use is centered around this Linux distribution. You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup, nor that LaDD with will as it is intended to (although there is a pretty good chance it could). **Do not** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
 
@@ -95,13 +95,13 @@ After you have completed the installation phase and you have booted onto the Ras
 
 Later on, after you have cloned this repository to your Raspberry Pi 3, if you want a script that automatically runs the "sudo apt-get update && sudo apt-get upgrade -y" command, located in this repository's "setup_files_for_LaDD" directory, there is an "update_everything.sh" script that you can execute in the terminal by either clicking on it and selecting "Execute in Terminal" (I recommend selecting this option instead of the "Execute" option), or by navigating to that directory in the Terminal and entering "./update_everything.sh".
 
-#### Step 2: Cloning This Repository
+### Step 2: Cloning This Repository
 
 This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
 
 Whenever I refer to "this repository" later on in this lengthy tutorial, I am referring to the clone of this repository that you have made.
 
-#### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
+### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
 
 This step will enable the ability for the Adafruit Touchscreen to work on the Raspberry Pi 3. Before you begin this step, shutdown the Raspberry Pi 3, disconnect it from all power, and attach the touchscreen to the Pi. Then, turn back on the Raspberry Pi and prepare for an in depth and complicated setup.
 
@@ -127,7 +127,7 @@ Third and finally, we are going to take advantage of that "99-fbdev.conf" file's
 
 And ***NOW*** reboot the Pi. I believe everything should work as I expect to work, with the touchscreen kernel in place, and the touchscreen functioning. *However*, before doing anything, check one more thing. In the same folder as "99-calibration.conf" ("/etc/X11/xorg.conf.d/"), check to see if there is a file also named "99-fbdev.conf". Now, I believe this file takes over when the file also named "99-fbdev.conf" in "/usr/share/X11/xorg.conf.d/" is "disabled", telling the Pi to display things on the touchscreen. If there is no such file named "99-fbdev.conf" in "/etc/X11/xorg.conf.d/", then just copy "99-fbdev(etc).conf" from the "example_files" directory into that directory, rename it to remove the "(etc)" part (naturally), and finally reboot. From here on out, the touchscreen should be fully configured. To truly test the touchscreen, run "change_display.sh", reboot, and try using the touchscreen. If it is not working as expected, run "change_display.sh" *with your mouse*, reboot, and edit the "99-calibration.conf"'s "Option "Calibration" " and "/boot/config.txt"'s "rotate" option until things work as expected, although, with what I have made you do, I hope you do not have to do this.
 
-#### Step 4: Downloading, Compiling, and Installing OpenCV
+### Step 4: Downloading, Compiling, and Installing OpenCV
 
 With the touchscreen behind us, we can move on to, as the name of this step says, "downloading" the source code, "compiling" it, and "installing OpenCV". I have tried to make this step as simple as possible. Go to the "setup_files_for_LaDD" directory in this repository and follow the instructions in the "SETUP_README.txt" file. I would *highly* suggest running in terminal *while in a terminal*. Open a terminal, navigate to the "setup..." directory, then run each file by typing "./*whatever-the-name-of-the-file-is*". This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
 
@@ -141,11 +141,11 @@ The tutorials that I used to help me make these files are as follows:
 
 The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found", not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the "sudo apt-get remove libopencv*" command, not the "autoremove" one, as that removes packages that the package manager "thinks" are being used. I highly suggest just not running the "autoremove" one.
 
-#### Step 5 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
+### Step 5 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
 
 This step is unnecessary, but a nice feature to enable to have if you like to not have to hit the Num Lock button on your keypad on or not on your keyboard. You can find instructions on how to enable this feature in the "setting_up_numlock_at_boot.txt" file under "setup_files_for_LaDD". This feature was deemed necessary when earlier in the PA Governors STEM Challenge (the competition that spawned LaDD) when we originally planned to use a USB keypad and a 20x4 Adafruit monochrome character LCD screen for the user-interface/user-input, but with the inclusion of the Adafruit touchscreen, those other parts were not required any more and this feature not required anymore.
 
 And that is it for the "Software Setup" phase. Congratualtions for making it this far! There is one more phase before LaDD is complete and fully operationaly.
 
 ---
-### Final Assembly
+## Final Assembly
