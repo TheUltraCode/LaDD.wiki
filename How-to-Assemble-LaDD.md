@@ -141,7 +141,11 @@ The tutorials that I used to help me make these files are as follows:
 
 The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found", not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the "sudo apt-get remove libopencv*" command, not the "autoremove" one, as that removes packages that the package manager "thinks" are being used. I highly suggest just not running the "autoremove" one.
 
-### Step 5 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
+### Step 5: Place and Edited a Helpful, Provided Script to Run LaDD
+
+This step will provide an easy way for you the user to run LaDD's software when you are using the touchscreen. I have provided an executable script named "run_LaDD.sh" in the "setup_files_for_LaDD" directory that, when ran, starts up LaDD's software (the code from this repository you have downloaded). Copy this file to the desktop, open it up in a text editor of your choice, and on the first line after "cd", provide the path to the directory of this repository's "root" where "main.py" is located (e.g "~/LaDD"). Save the file, then whenever you want to run LaDD, run it, but this time, I would suggest just clicking the "Execute" option, to not have that terminal window popping up, as there is no need for it. Any thing that LaDD would want to tell you should be displayed by the user interface of LaDD, not via text printed to a terminal.
+
+### Step 6 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
 
 This step is unnecessary, but a nice feature to enable to have if you like to not have to hit the Num Lock button on your keypad on or not on your keyboard. You can find instructions on how to enable this feature in the "setting_up_numlock_at_boot.txt" file under "setup_files_for_LaDD". This feature was deemed necessary when earlier in the PA Governors STEM Challenge (the competition that spawned LaDD) when we originally planned to use a USB keypad and a 20x4 Adafruit monochrome character LCD screen for the user-interface/user-input, but with the inclusion of the Adafruit touchscreen, those other parts were not required any more and this feature not required anymore.
 
