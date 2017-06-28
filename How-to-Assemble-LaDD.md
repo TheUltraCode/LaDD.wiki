@@ -164,4 +164,5 @@ Finally the moment of truth. Connect the USB-to-Micro-USB to the Pi and to the U
 ---
 
 Previous: [History of LaDD](https://github.com/TheUltraCode/LaDD/wiki/History-of-LaDD)
-Next: [How to Use LaDD]()
+
+Next: [How to Use LaDD](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD)
