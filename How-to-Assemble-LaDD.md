@@ -144,9 +144,9 @@ The latter one mentions as a first step to remove the OpenCV libraries (version 
 
 ### Step 5: Installing Additional Packages
 
-This step will make sure that other packages LaDD uses that were not already installed in the previous step are installed. First, we need to update the version "pyserial". This is extremely crucial for the "obd" package that we are going to install soon to work. First, uninstall the ones already installed that are from the apt-get repositories by running the following:
+This step will make sure that other packages LaDD uses that were not already installed in the previous step are installed. First, we need to update the version "pyserial". This is extremely crucial for the "obd" package that we are going to install soon to work. First, uninstall the apt-get repository's one by running the following:
 
-    `sudo apt-get purge python-serial python3-serial`
+    `sudo apt-get purge python3-serial`
 
 Then, install the pip3 version:
 
@@ -155,6 +155,12 @@ Then, install the pip3 version:
 Next, install "obd":
 
     `sudo pip3 install obd`
+
+Moving onto the last package of importance: Pillow. It is a fork of the PIL (Python Image Library) that is constantly updated and is not depreciated. First, we need to uninstall the apt-get repository's one:
+
+    `sudo apt-get purge python3-pil`
+
+    ! Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu python-sense-hat python3-sense-emu python3-sense-hat sense-emu-tools sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if 
 
 
 
