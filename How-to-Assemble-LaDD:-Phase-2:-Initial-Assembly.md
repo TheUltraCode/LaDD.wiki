@@ -1,4 +1,4 @@
-# Initial Assembly
+## Initial Assembly
 
 With everything ready, it is now time to assemble the hardware of LaDD together.
 
