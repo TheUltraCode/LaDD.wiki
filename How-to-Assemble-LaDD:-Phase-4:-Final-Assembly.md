@@ -1,4 +1,4 @@
-# Final Assembly
+## Final Assembly
 
 Finally, with both the software and hardware sides complete, it is time to assemble LaDD! First, shutdown the Pi and prevent any power from going to it, if that is not the case already. Second, remove the touchscreen, if it is not already removed. Third, attach the Pi Camera's ribbon cable to the Raspberry Pi, making sure that the cable is directed to "come away" from the Pi over the USB and Ethernet ports. Fourth, reattach the touchscreen, making sure that the Piezo buzzer is routed away from the bottom of it. Now, if you just want to work on the software of LaDD, you are ready! Just make sure to comment out all of the lines of code dealing with the OBD connection and the Pi camera after the tests in "main.py" (more on that later in "How to Use LaDD").
 
