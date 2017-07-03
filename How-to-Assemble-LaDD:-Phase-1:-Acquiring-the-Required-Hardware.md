@@ -20,7 +20,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * USB(Type A)-to-Mini-USB cable
 * In-car 5 V cigarrette lighter USB (Type A) charger
 
->! - Note: If the RAMMount mount above does not already come with one, you will need to get a 1/4"-to-1/4" screw. We borrowed one for the competition that did not come with one, so we had to by such a screw. Because of its length, we also put two washers onto the screw before we attached the Raspberry Pi Camera case (with the Raspberry Pi Camera inside) to it so that the screw would not touch the camera board itself through the case. Although we did not use it ourselves, Adafruit sells such a screw as a "screw adapter":
+>! - Note: If the RAMMount mount above does not already come with one, you will need to get a 1/4"-to-1/4" screw. We borrowed one for the competition that did not come with one, so we had to buy such a screw. Because of its length, we also put two washers "onto" the screw before we attached the Raspberry Pi Camera case (with the Raspberry Pi Camera inside) to it so that the screw would not touch the camera board itself through the case. Although we did not use it ourselves, Adafruit sells such a screw as a "screw adapter":
 >* Adafruit 1/4" to 1/4" Screw Adapter ([[https://www.adafruit.com/product/2632]])
 >
 >although one without a central "block" would probably be better if one could be found.
