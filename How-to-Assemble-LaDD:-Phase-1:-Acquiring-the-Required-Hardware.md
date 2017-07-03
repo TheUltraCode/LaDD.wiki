@@ -39,3 +39,7 @@ Note: The last two parts in the list immediately above are used to keep the Rasp
 to assemble LaDD together, with the Raspberry Pi 3 screwed to the extension board, and the OBD-II UART board bolted to the extension board.
 
 ---
+
+Previous: [How to Assemble LaDD](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD)
+
+Next: [Phase 2: Initial Assembly](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-2:-Initial-Assembly)
