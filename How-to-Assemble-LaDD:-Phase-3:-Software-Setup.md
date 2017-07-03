@@ -93,3 +93,7 @@ This step is unnecessary, but a nice feature to enable to have if you like to no
 And that is it for the "Software Setup" phase. Congratualtions for making it this far! There is one more phase before LaDD is complete and fully operationaly.
 
 ---
+
+Previous: [Phase 2: Initial Assembly](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-2:-Initial-Assembly)
+
+Next: [Phase 4: Final Assembly](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-4:-Final-Assembly)
