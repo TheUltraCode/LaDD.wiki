@@ -7,3 +7,7 @@ If you want to go ahead and put this into your vehicle and use it, it is going t
 Finally the moment of truth. Connect the USB-to-Micro-USB to the Pi and to the USB cigarette charger. Turn on your vehicle, plug in the charger to a cigarette-lighter port in your vehicle, and wait for the Pi to boot. After booting, run the "run_LaDD.sh" script, wait for it to start up, and you will be met with the user interface of LaDD. Navigate to the "Camera" tab, click (or tap in this case) the combobox, which has the current value "Full Frame" selected, and select the "Region of Interest Frame". After doing this, you will see what the camera is seeing in the frame to the right. I would suggest driving to a relatively empty part of a flat and even parking lot to help you center both the RAMMount and the Pi camera (more on this in "How to Use LaDD"). After it is set up, begin driving with the help of LaDD! If you want a comprehensive look on how to use LaDD, go to the next page in this wiki, "How to Use LaDD".
 
 ---
+
+Previous: [Phase 3: Software Setup](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-3:-Software-Setup)
+
+Next: [How to Assemble LaDD](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD)
