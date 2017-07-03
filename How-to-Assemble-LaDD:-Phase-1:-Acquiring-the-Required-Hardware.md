@@ -1,6 +1,6 @@
 ## Acquiring the Required Hardware
 
-LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
+LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that allow you to use the Raspberry Pi 3 effectively, if at all, that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
 * Raspberry Pi 3 Model B
 * Micro SD card (for the Raspberry Pi 3) (minimum requirement = ~8 GB; suggested maximum = 16 GB)
 * Raspberry Pi Camera V2
@@ -16,6 +16,10 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * SparkFun OBD-II to DB9 Cable ([[https://www.sparkfun.com/products/10087]])
 * RAMMount RAM Twist-Lock™ Suction Cup Mount with 1/4-20 Camera Threaded Adapter ([[http://www.rammount.com/part/RAM-B-224-1-366U]])
 * (Potentially) Washers (Quantity: >=2)
+* M2.5 Male-Female Threaded Hex Standoff (Quantity: 4) ([[https://www.mcmaster.com/#93655A008]])
+* M2.5 Steel Hex Nut (Quantity: 4) ([[https://www.mcmaster.com/#90592A006]])
+* Usual computer peripherals (Monitor, USB keyboard and mouse)
+* Wall-outlet 5 V USB (Type A) or all-in-one Micro USB charger
 * USB(Type A)-to-Micro-USB cable
 * USB(Type A)-to-Mini-USB cable
 * In-car 5 V cigarrette lighter USB (Type A) charger
@@ -27,13 +31,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 
 However, this list excludes all of the parts used on what was called the "extension board" (designed by fellow teammate John "Trey" Foreman and printed by OSH Park), which had three functions: one, take the power from a cigarrette-lighter barrel-jack charger and regulate it to be used by the Raspberry Pi 3; two, provide a place for the Piezo buzzer; and three, act as a place to mount the Raspberry Pi 3 on top of it and the aforementioned SparkFun OBD-II UART Board with its SparkFunFTDI Basic Breakout mini-board below it. Such a list of those additional parts might be put up in this wiki at a latter date.
 
-Also note that I am only listing parts LaDD as a whole uses *in-vehicle*, not just using the Raspberry Pi 3 alone. To use the Raspberry Pi 3 outside of a vehicle environment to get the whole thing set up, I would suggest these parts:
-* Usual computer peripherals (Monitor, USB keyboard and mouse)
-* Wall-outlet 5 V USB (Type A) or all-in-one Micro USB charger
-* M2.5 Male-Female Threaded Hex Standoff (Quantity: 4) ([[https://www.mcmaster.com/#93655A008]])
-* M2.5 Steel Hex Nut (Quantity: 4) ([[https://www.mcmaster.com/#90592A006]])
-
-The last two parts in the list immediately above are used to keep the Raspberry Pi 3 above the surface it is on. We used them, in addition to the following:
+The two parts in the list above with names beginning in "M2.5" are used to keep the Raspberry Pi 3 above the surface it is on. We used them, in addition to the following:
 * M2.5 18-8 Stainless Steel Phillips Rounded Head Screws ([[https://www.mcmaster.com/#92000A102]])
 
 to assemble LaDD together, with the Raspberry Pi 3 as well as the OBD-II UART board connected to the extension board.
