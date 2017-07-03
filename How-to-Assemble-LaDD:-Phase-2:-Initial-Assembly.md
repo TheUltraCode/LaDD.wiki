@@ -39,3 +39,7 @@ After that, place the Pi Camera board into the Adafruit Pi Camera Case and snap 
 And that's it for the "Initial Assembly" phase. Next is dealing with the software-side of LaDD, which is a *lot* more difficult and longer to complete than this phase. Get ready to spend a day or two on the next phase.
 
 ---
+
+Previous: [Phase 1: Acquiring the Required Hardware](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-1:-Acquiring-the-Required-Hardware)
+
+Next: [Phase 3: Software Setup](https://github.com/TheUltraCode/LaDD/wiki/How-to-Assemble-LaDD:-Phase-3:-Software-Setup)
