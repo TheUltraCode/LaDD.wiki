@@ -1,4 +1,4 @@
-# Software Setup
+## Software Setup
 
 Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase. Also, **if you begin this phase's Step 3, make sure you complete it before doing anything else with your Raspberry Pi 3**.
 
