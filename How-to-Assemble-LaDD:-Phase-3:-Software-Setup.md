@@ -78,9 +78,7 @@ Moving onto the last package of importance: Pillow. It is a fork of the PIL (Pyt
 
     `sudo apt-get purge python3-pil`
 
-    ! Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu python-sense-hat python3-sense-emu python3-sense-hat sense-emu-tools sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if 
-
-
+>! - Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu, python-sense-hat, python3-sense-emu, python3-sense-hat, sense-emu-tools, sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if at any time python3-pil is reinstalled over pip3's Pillow, the latter will be in essence "overwritten", and whenever you "import" Pillow in python3, you are using apt-get's version.
 
 ### Step 6: Place and Edited a Helpful, Provided Script to Run LaDD
 
