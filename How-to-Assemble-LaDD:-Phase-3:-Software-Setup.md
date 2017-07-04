@@ -28,7 +28,17 @@ Later on, after you have cloned this repository to your Raspberry Pi 3, if you w
 
 ### Step 2: Cloning This Repository
 
-This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
+This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update.
+
+To make this easy for those who are unfamiliar with GitHub, let us have the LaDD repository located in your home directory (/home/*whatever-your-user's-name-is*). Open up a Terminal window. By default, it is "pre-navigated" to your home directory, so no need to do navigating yourself. Then, run the following to clone LaDD to your Raspberry Pi 3:
+
+    git clone https://github.com/TheUltraCode/LaDD.git
+
+And that's it. Git will automatically create a directory named "LaDD" and populate it with the contents of this repository.
+
+To update your clone, just navigate to the LaDD directory via the Terminal, and run:
+
+    git pull master
 
 ### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
 
