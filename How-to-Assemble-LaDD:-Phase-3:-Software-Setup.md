@@ -1,26 +1,38 @@
 ## Software Setup
 
-Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase. Also, **if you begin this phase's Step 3, make sure you complete it before doing anything else with your Raspberry Pi 3**.
+Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase.
+
+>? - Whenever I refer to "this repository", I am referring to the clone of this repository that you will have made.
 
 ### Step 1: Installing the Raspbian OS
 
-For LaDD, we decided to use the Raspberry Pi Foundation's official OS, so the entire software setup phase and use is centered around this Linux distribution. You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup, nor that LaDD with will as it is intended to (although there is a pretty good chance it could). **Do not** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
+For LaDD, we decided to use the Raspberry Pi Foundation's official OS, Raspbian, so the entire software setup phase is centered around this Linux distribution.
 
-Depending on how you want to install Raspbian, there's the beginner friendly NOOBS installation image ([[https://www.raspberrypi.org/downloads/noobs/]]) and the plain Raspbian image ([[https://www.raspberrypi.org/downloads/raspbian/]]). For this project, I would highly recommend either the regular NOOBS image (which I believe is the same as the Raspbian PIXEL image) or the regular Raspbian PIXEL image itself, as they provide the complete Raspbian OS with plenty of extra tools and software and should make setting up LaDD easier. I am unsure of what the Raspbian Lite image leaves out exactly, and the NOOBS Lite image makes it so you have to pull a Raspbian image from the Internet, as it does not come with one, making installation of Raspbian a bit more complicated.
+>! - You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup, nor that LaDD with will as it is intended to (although there is a pretty good chance it could). **Do not** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
+
+Depending on how you want to install Raspbian, there's the beginner friendly NOOBS installation image ([[https://www.raspberrypi.org/downloads/noobs/]]) and the plain Raspbian image ([[https://www.raspberrypi.org/downloads/raspbian/]]). For this project, I would highly recommend either the regular NOOBS image (which I believe is the same as the Raspbian PIXEL image) or the regular Raspbian PIXEL image itself, as they provide the complete Raspbian OS with plenty of both necessary and extra tools and software that should make setting up LaDD easier, without having to worry about installing them. I am unsure of what the Raspbian Lite image leaves out exactly, and the NOOBS Lite image makes it so you have to pull a Raspbian image from the Internet, as it does not come with one, making installation of Raspbian a bit more complicated.
 
 Here is a helpful guide on preparing the SD card you have bought for LaDD for the installation process and how to install Raspbian on it ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
 
-After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following (ignoring the quotes): "sudo apt-get update && sudo apt-get upgrade -y". I would also, just in case it was not installed already, to install git, which will allow you to clone this repository. To do so, run "sudo apt-get install git git-core git-man -y" in the Terminal. I would then suggest afterwards to reboot the Raspberry Pi 3, which you can do while still in the Terminal by running the command "sudo reboot".
+After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following:
 
-Later on, after you have cloned this repository to your Raspberry Pi 3, if you want a script that automatically runs the "sudo apt-get update && sudo apt-get upgrade -y" command, located in this repository's "setup_files_for_LaDD" directory, there is an "update_everything.sh" script that you can execute in the terminal by either clicking on it and selecting "Execute in Terminal" (I recommend selecting this option instead of the "Execute" option), or by navigating to that directory in the Terminal and entering "./update_everything.sh".
+    sudo apt-get update && sudo apt-get upgrade -y
+
+I would also, just in case it was not installed already, to install git and associated packages, which will allow you to clone this repository:
+
+    sudo apt-get install git git-core git-man -y
+
+I would then suggest afterwards to reboot the Raspberry Pi 3, which you can do while still in the Terminal by running the command `sudo reboot`.
+
+Later on, after you have cloned this repository to your Raspberry Pi 3, if you want a script that automatically runs the `sudo apt-get update && sudo apt-get upgrade -y` command, located in this repository's "setup_files_for_LaDD" directory, there is an "update_everything.sh" script that you can execute in the terminal by either clicking on it and selecting "Execute in Terminal" (I recommend selecting this option instead of the "Execute" option), or by navigating to that directory in the Terminal and entering `./update_everything.sh`.
 
 ### Step 2: Cloning This Repository
 
 This step downloads this entire repository to your Raspberry Pi 3 for you to use and allows for it later to be update. This should be self-explanatory.
 
-Whenever I refer to "this repository" later on in this lengthy tutorial, I am referring to the clone of this repository that you have made.
-
 ### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
+
+>! - If you begin this step, make sure you complete it before doing anything else with your Raspberry Pi 3.
 
 This step will enable the ability for the Adafruit Touchscreen to work on the Raspberry Pi 3. Before you begin this step, shutdown the Raspberry Pi 3, disconnect it from all power, and attach the touchscreen to the Pi. Then, turn back on the Raspberry Pi and prepare for an in depth and complicated setup.
 
