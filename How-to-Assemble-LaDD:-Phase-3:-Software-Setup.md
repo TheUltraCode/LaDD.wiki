@@ -48,9 +48,36 @@ This step will allow for the Adafruit Touchscreen to work on the Raspberry Pi 3.
 
 >! - Warning: to make this as painless as possible, do **NOT** restart the Raspberry Pi until I say so. Doing so may make this process a *bit* more difficult than it needs to be.
 
-First, head over to this link ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/detailed-install]]); this website can also be navigated to by going over to the touchscreen's product page on Adafruit's website and clicking on that hyperlinked text that goes along the lines of "We've created a custom kernel package based...", and then, after navigating to that hyperlinked page, clicking on the "Detailed Installation" link on the side "list" of links. This is where the instructions to do the manual installation of the specialized kernel are located. Go ahead and begin the tutorial, and work your way until you get to the editing of the "/boot/config.txt" file. I would suggest to type "leafpad" instead of "nano" for those unfamiliar to nano where it asks you to type into the terminal "sudo nano /boot/config.txt", as leafpad is like Notepad in Windows. After opening "config.txt", scroll down to the bottom of the file, then enter the lines of text they tell you to enter. After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the terminal). For reference, I have provided the file that is on our original LaDD's Raspberry Pi 3 under the "example_files" directory in LaDD's repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option needs to be set to 270, as it is in our Pi's.
+I will be pulling most of the steps provided below from this tutorial provided by Adafruit itself ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/detailed-install]]) (this website can also be navigated to by going over to the touchscreen's product page on Adafruit's website and clicking on that hyperlinked text that goes along the lines of "We've created a custom kernel package based...", and then, after navigating to that hyperlinked page, clicking on the "Detailed Installation" link on the side "list" of links). This link is where the beginning of the instructions to do the manual installation of the specialized kernel are located. In an effort to make this tutorial easier (in the sense of not having me refer you to look and their page, then back at this, and back at their's, etc.), I will copy much of what they have on their page that we will be using onto this page. I will refer to this page and the ones following it somewhat still, though, so open it up in a new tab to have it ready.
 
-Next, the instructions say to shutdown or reboot the Pi. Like I said earlier, *DO NOT*! Instead, skip ahead to the part where they are editing the "modules.conf" file in the "/etc/modules" directory. Open that file (either with leafpad or nano). Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera. Refer to the "modules(etc).conf" file in this repository's "example_files" directory to see what you need to have in your "modules.conf" file. The "i2c-dev" line in mine, I have no idea what that sets up, but if you do not have it already in your own file, I do not think it will hurt to put it in there after the lines that start with "#" (which designate "comments"). Next, you *must* add "bcm2835-v4l2" on the next line below it, which enables support for the Pi Camera at least with OpenCV, to my knowledge, and after that the "stmpe_ts" line for the touchscreen.
+First, we are going to need to get access to Adafruit's special touchscreen kernel. Run the follow commands one after the other in a Terminal window:
+
+    curl -SLs https://apt.adafruit.com/add-pin | sudo bash
+    sudo apt-get install raspberrypi-bootloader
+
+Next, we are going to edit Raspbian's "/boot/config.txt" file. Still in the Terminal, run the following to open the file:
+
+    sudo leafpad /boot/config.txt
+
+After opening "config.txt", scroll down to the bottom of the file, then enter the lines of text provided below:
+
+    [pi1]
+    device_tree=bcm2708-rpi-b-plus.dtb
+    [pi2]
+    device_tree=bcm2709-rpi-2-b.dtb
+    [all]
+    dtparam=spi=on
+    dtparam=i2c1=on
+    dtparam=i2c_arm=on
+    dtoverlay=pitft35r,rotate=90,speed=42000000,fps=20
+
+After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the terminal, especially ones requiring `sudo` permissions). For reference, I have provided the file that is on the original LaDD's Raspberry Pi 3 under the "example_files" directory in this repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option needs to be set to 270, as it is in our Pi's. If you want more info on the different options, refer to the Adafruit page.
+
+Next, we are going to edit the "modules.conf" file in the "/etc/modules" directory. Still in the Terminal, open the file like before:
+
+    sudo leafpad /etc/modules
+
+Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera. Refer to the "modules(etc).conf" file in this repository's "example_files" directory to see what you need to have in your "modules.conf" file. The "i2c-dev" line in mine I have no idea what that sets up, but if you do not have it already in your own file, I do not think it will hurt to put it in there after the lines that start with "#" (which designate "comments"). Next, you *must* add "bcm2835-v4l2" on the next line below it, which enables support for the Pi Camera at least with OpenCV, to my knowledge, and after that the "stmpe_ts" line for the touchscreen.
 
 Skip ahead then to the part where they want you to create a "99-calibration.conf" file. Do go ahead with executing the command "sudo mkdir /etc/X11/xorg.conf.d" ***if*** the directory "/etc/X11/xorg.conf.d" does not already exist on your Pi. Then, instead of creating your own "99-calibration.conf" file, copy the "99-calibration(etc).conf" file from this repository's "example_files" directory, copy it into that directory, and finally rename it to "99-calibration.conf" (the "(...)" parts of all of those files in the "example_files" directory were added by me to designate under which root directory they are located in; in essence, they were to help me and you to correctly refer to each file, but interfere with the "function" of each file, so if you want to use any of the files under "example_files", remove the "(...)" part from their names. You may have already noticed too that I entered on the line that begins with "#Path: " in each of the files to designate where I have pulled them from our Pi). Note: the reason why the 3800 and the 3900 have switched places is to insure the proper setup of the touchscreen under the configuration that I am providing you with.
 
