@@ -16,15 +16,15 @@ Next, remove the standard-length cable from the Pi Camera V2 module if currently
 
 Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2.5-4" pair of electrical wires. Refer to the images below to help you to assemble LaDD easily and effectively.
 
->![Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B: GPIO Setup - Physical Numbering](https://c1.staticflickr.com/5/4021/35534483892_03a52d3126_b.jpg)
->Physical Numbering for the GPIO Pins on Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B.
+>![Raspberry Pi Model A and B: GPIO Setup - Physical Numbering](https://c1.staticflickr.com/5/4216/35664101376_b3057d3503_b.jpg)
+>Physical Numbering for the GPIO Pins on the Raspberry Pi Model A and B.
 >
->Source: https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md
+>Source: https://www.raspberrypi.org/documentation/usage/gpio/
 
->![Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B: GPIO Setup - GPIO Numbering](https://c1.staticflickr.com/5/4214/35316171720_e6efe717c2_b.jpg)
->GPIO Numbering for the GPIO Pins on Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B.
+>![Raspberry Pi Model A and B: GPIO Setup - GPIO Numbering](https://c1.staticflickr.com/5/4077/35664101326_f9250f0148_b.jpg)
+>GPIO Numbering for the GPIO Pins on the Raspberry Pi Model A and B.
 >
->Source: https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md
+>Source: https://www.raspberrypi.org/documentation/usage/gpio/
 
 >![Bottom of Adafruit's PiTFT Plus 480x320 3.5" TFT+Touchscreen for Raspberry Pi](https://cdn-shop.adafruit.com/970x728/2441-11.jpg)
 >Bottom of Adafruit's PiTFT Plus 480x320 3.5" TFT+Touchscreen for Raspberry Pi
