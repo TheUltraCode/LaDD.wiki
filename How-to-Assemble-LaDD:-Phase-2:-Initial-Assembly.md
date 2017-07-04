@@ -12,7 +12,7 @@ Next, remove the standard-length cable from the Pi Camera V2 module if currently
 
 ### Step 3: Connect Piezo Buzzer to Adafruit PiTFT Touchscreen via Solder Connection
 
-**\*\*\* WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR! \*\*\***
+>! - WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR!
 
 Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2.5-4" pair of electrical wires. Refer to the images below to help you to assemble LaDD easily and effectively.
 
