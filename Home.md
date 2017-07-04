@@ -1,4 +1,4 @@
-\*Note: this wiki is a work in progress. When this message is gone, then the wiki is completely operational.
+\*Note: this wiki is a work in progress. When this message is gone, then the wiki is completely operational. As of now, though, the "How to Assemble LaDD" page and its sub-pages are essentially entirely complete.
 
 ### What is LaDD?
 
