@@ -115,21 +115,33 @@ And ***NOW*** reboot the Pi. I believe everything should work as I expect to wor
 
 ### Step 4: Downloading, Compiling, and Installing OpenCV
 
-With the touchscreen behind us, we can move on to, as the name of this step says, "downloading" the source code, "compiling" it, and "installing OpenCV". I have tried to make this step as simple as possible. Go to the "setup_files_for_LaDD" directory in this repository and follow the instructions in the "SETUP_README.txt" file. I would *highly* suggest running in Terminal *while in a Terminal*. Open a Terminal, navigate to the "setup..." directory, then run each file by typing "./*whatever-the-name-of-the-file-is*". This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
+With the touchscreen behind us, we can move on to, as the name of this step says, "downloading" the source code, "compiling" it, and "installing OpenCV". I have tried to make this step as simple as possible. Go to the "setup_files_for_LaDD" directory in this repository and follow the instructions in the "SETUP_README.txt" file. I would *highly* suggest running the provided script files listed in the "SETUP_README.txt" file in Terminal *while in a Terminal*. Open a Terminal, navigate to the "setup..." directory, then run each file as shown earlier:
 
-Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compiled and installed, you can just run "update_OpenCV_source_code.sh" in the Terminal, then run "build_and_install_OpenCV.sh".
+    ./*whatever-the-name-of-the-file-is*
 
-When you get to running the file "build_and_install_OpenCV.sh", I have it run just the "make" command without the "-j 4" flag option, because when I tried to run "-j4" (that is exactly how I was told to type in according to a tutorial that I used to compile and install OpenCV on our Raspberry Pi 3), it would produce errors, so instead of trying to leverage all four cores the Pi has to offer, I just ran "make" utilizing one of the Pi's core. I believe how you should type the flag option is "-j 4", not "-j4", but I have not tried it. If you want to try to speed up the build process of OpenCV from multiple hours using just the "make" command without the "-j" flag option to an hour or two, then open up the "build_and_install_OpenCV.sh" file and add " -j *number-of-cores-you-want-to-use-(e.g.4)*" after "make". Again, run this file in Terminal while in one, so you can see any errors if they do arise.
+This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
+
+>? - Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compiled and installed, you can just run "update_OpenCV_source_code.sh" in the Terminal, then run "build_and_install_OpenCV.sh".
+
+>? - When you get to running the file "build_and_install_OpenCV.sh", I have it run just the "make" command without the "-j 4" flag option, because when I tried to run "-j4" (that is exactly how I was told to type in according to a tutorial that I used to compile and install OpenCV on my Pi), it would produce errors, so instead of trying to leverage all four cores the Pi has to offer, I just ran "make" utilizing one of the Pi's core. I believe how you should type the flag option is "-j 4", not "-j4", but I have not tried it. If you want to try to speed up the build process of OpenCV from multiple hours using just the "make" command without the "-j" flag option to an hour or two, then open up the "build_and_install_OpenCV.sh" file and add " -j *number-of-cores-you-want-to-use-(e.g.-4)*" after "make" on the same line. Again, run this file in a Terminal window, so you can see any errors if they do arise.
 
 The tutorials that I used to help me make these files are as follows:
 * [[http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/]]
 * [[http://pklab.net/index.php?lang=EN&id=392]]
 
-The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found", not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the "sudo apt-get remove libopencv*" command, not the "autoremove" one, as that removes packages that the package manager "thinks" are being used. I highly suggest just not running the "autoremove" one.
+The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found" by the Python3 interpreter, not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the following:
+
+    sudo apt-get remove libopencv*
+
+and not the following:
+
+    sudo apt-get autoremove
+
+as the latter removes packages that the package manager "thinks" are not being used. I highly suggest just not running the `autoremove` one.
 
 ### Step 5: Installing Additional Packages
 
-This step will make sure that other packages LaDD uses that were not already installed in the previous step are installed. First, we need to update the version "pyserial". This is extremely crucial for the "obd" package that we are going to install soon to work. First, uninstall the apt-get repository's one by running the following:
+This step will make sure that other packages LaDD uses that were not already installed in the previous step are installed. First, we need to update the version of "pyserial". This is extremely crucial for the "obd" package that we are going to install soon to work. First, uninstall the apt-get repository's one by running the following:
 
     sudo apt-get purge python3-serial
 
@@ -145,7 +157,7 @@ Moving onto the last package of importance: Pillow. It is a fork of the PIL (Pyt
 
     sudo apt-get purge python3-pil
 
->! - Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu, python-sense-hat, python3-sense-emu, python3-sense-hat, sense-emu-tools, sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if at any time python3-pil is reinstalled over pip3's Pillow, the latter will be in essence "overwritten", and whenever you "import" Pillow in python3, you are using apt-get's version.
+>! - Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu, python-sense-hat, python3-sense-emu, python3-sense-hat, sense-emu-tools, sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if at any time python3-pil is reinstalled over pip3's Pillow, the latter will be in essence "overwritten", and whenever you "import" Pillow in Python3, you are using apt-get's version.
 
 Finally, we install the pip3 version:
 
@@ -153,7 +165,7 @@ Finally, we install the pip3 version:
 
 That's it. All packages used by LaDD have now been installed.
 
-### Step 6: Place and Edited a Helpful, Provided Script to Run LaDD
+### Step 6: Place and Edit a Helpful, Provided Script to Run LaDD
 
 This step will provide an easy way for you the user to run LaDD's software when you are using the touchscreen. I have provided an executable script named "run_LaDD.sh" in the "setup_files_for_LaDD" directory that, when ran, starts up LaDD's software (the code from this repository you have downloaded). Copy this file to the desktop, open it up in a text editor of your choice, and on the first line after "cd", provide the path to the directory of this repository's "root" where "main.py" is located (e.g "~/LaDD"). Save the file, then whenever you want to run LaDD, run it, but this time, I would suggest just clicking the "Execute" option, to not have that Terminal window popping up, as there is no need for it. Any thing that LaDD would want to tell you should be displayed by the user interface of LaDD, not via text printed to a Terminal.
 
