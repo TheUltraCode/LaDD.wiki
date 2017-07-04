@@ -12,15 +12,24 @@ Next, remove the standard-length cable from the Pi Camera V2 module if currently
 
 ### Step 3: Connect Piezo Buzzer to Adafruit PiTFT Touchscreen via Solder Connection
 
-Links:
-* Raspberry Pi Models A & B GPIO Setup [[https://www.raspberrypi.org/documentation/usage/gpio/]]
-* Picture of the Bottom of Adafruit's PiTFT Touchscreen ([[https://www.adafruit.com/product/2441]])
-
 **\*\*\* WARNING: THIS STEP REQUIRES THE USE OF A SOLDERING KIT, A POTENTIALLY HAZARDOUS PIECE OF EQUIPMENT THAT CAN CAUSE SEVERE BURNS AND DAMAGE THINGS WITH THE HOT SOLDER IT PRODUCES, SO TAKE THE PROPER PRECAUTIONS! I CANNOT SAY WHAT THOSE ARE EXACTLY, BUT THAT IS WHAT THE INTERNET IS FOR! \*\*\***
 
-Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2.5-4" pair of electrical wires.
+Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2.5-4" pair of electrical wires. Refer to the images below to help you to assemble LaDD easily and effectively.
 
-Open the two links provided above. One is the official Raspberry Pi Foundation's page on the GPIO setup of the original Raspberry Pi 1 Models A and B (scroll down until you find the picture under the heading "Physical Numbering"). The other is Adafruit's PiTFT page, the same one as above. Find the image displaying the back of the PiTFT touchscreen with a quarter next to it, which is most likely the fifth one in the selection available, and then click on it. These two pictures will help you complete this step.
+>![Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B: GPIO Setup - Physical Numbering](https://c1.staticflickr.com/5/4021/35534483892_03a52d3126_b.jpg)
+>Physical Numbering for the GPIO Pins on Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B.
+>
+>Source: https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md
+
+>![Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B: GPIO Setup - GPIO Numbering](https://c1.staticflickr.com/5/4214/35316171720_e6efe717c2_b.jpg)
+>GPIO Numbering for the GPIO Pins on Models A+, B+, Raspberry Pi 2 B and Raspberry PI 3 B.
+>
+>Source: https://www.raspberrypi.org/documentation/usage/gpio-plus-and-raspi2/README.md
+
+>![Bottom of Adafruit's PiTFT Plus 480x320 3.5" TFT+Touchscreen for Raspberry Pi](https://cdn-shop.adafruit.com/970x728/2441-11.jpg)
+>Bottom of Adafruit's PiTFT Plus 480x320 3.5" TFT+Touchscreen for Raspberry Pi
+>
+>Source: https://www.adafruit.com/product/2441
 
 Okay, now that everything necessary is in reach, we can begin. First, take your PiTFT touchscreen you should have at hand and look at the naked 2X13 group of GPIO pins. As should be clearly seen in the image from the Adafruit page, there is a "1" in an obtuse triangle next to the #1 GPIO pin, which is located on the end of the 2X13 group next to the covered 2X20 group of GPIO pins. Locate that on your own touchscreen. Now that you have found it, refer to the Raspberry Pi Foundation's page and look at that "diagram" showing the "physical numbering" as well as the type of the GPIO pins of the 2X13 GPIO pin group. The pin denoted by the "1" next to the pin on the touchscreen is the "1" on the "diagram," the pin "above" of the # "1" pin on the touchscreen is the "2" pin, and so on. You should now be "oriented" with the layout of the GPIO pins on the touchscreen, as well as be able to find their "physical numbering" and their type (3.3/5 V, ground, or GPIO).
 
