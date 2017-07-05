@@ -1,3 +1,5 @@
+This part of the wiki is devoted to 
+
 ### Understanding How to Use LaDD's "main.py"
 
 ### How to Use LaDD's User Interface
