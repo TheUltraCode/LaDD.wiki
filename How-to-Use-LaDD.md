@@ -61,6 +61,35 @@ While it is important to learn how to use LaDD's user interface to both successf
         audio_process.join()
         OBD_process.join()
 
+I will not go in-depth necessarily into what each part does and how they exactly work here (I will do that in "A Technical Breakdown of LaDD" later), but I give you a sense of what somethings do and how to control and inspect LaDD by editing some parts of "main.py".
+
+#### Data and Configuration Variables
+
+First, let's look at the `data_vars` part:
+
+    data_vars = user_interface.User_Interface.get_data_vars()
+    shared_dict['binary_threshold_value_lower_end'] = data_vars[1]['binary_threshold_value_lower_end']
+    shared_dict['first_row_for_warping'] = data_vars[1]['first_row_for_warping']
+
+`user_interface.User_Interface.get_data_vars()` pulls the "data variables" from "data.csv" in the form of the following list: `[True,{'binary_threshold_value_lower_end':*value*,'first_row_for_warping':*value*}]`. If the list's first index's value is "False", that means that either the second value after the comma on each row in "data.csv" was an invalid argument or that there was no value entered in the first place. By checking this value, you can find out whether or not there was an "error" in retrieving a "variable".
+
+Also, if you want to "permanently" set the value of one of the data variables, regardless of whatever is or is not in "data.csv", just set `shared_dict['binary_threshold_value_lower_end']` or `shared_dict['first_row_for_warping']` to that value. Just make sure to comment-out whatever is currently after the `=` if you want to change your mind!
+
+These same rules apply to the following `config_vars` part:
+
+    config_vars = user_interface.User_Interface.get_config_vars()
+    shared_dict['vehicle_width'] = config_vars[1]['vehicle_width']
+    shared_dict['baud_rate'] = config_vars[1]['baud_rate']
+
+The last two lines of this part test to make sure the first index of `config_vars` is "True", or else it prevents everything but the user interface from working:
+
+    if not config_vars[0]:
+        shared_dict['turn_off_LaDD'] = True
+
+Again, you can comment this out if you do not want to worry about such a "kill-switch".
+
+#### OBD- and Camera-Check
+
 ### How to Use LaDD's User Interface
 
 ---
