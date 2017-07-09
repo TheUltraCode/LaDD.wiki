@@ -8,8 +8,8 @@ Some things to watch out for:
 
 ---
 
-* Part I: [How to "Use" LaDD's "main.py"](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-I:-How-to-%22Use%22-LaDD's-%22main.py%22)
-* Part II: [How to Use LaDD's User Interface](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-II:-How-to-Use-LaDD's-User-Interface)
+* [Part I: How to "Use" LaDD's "main.py"](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-I:-How-to-%22Use%22-LaDD's-%22main.py%22)
+* [Part II: How to Use LaDD's User Interface](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-II:-How-to-Use-LaDD's-User-Interface)
 
 ---
 
