@@ -14,7 +14,7 @@ When you run LaDD, you will first be greeted with the "Main" page of LaDD's user
 
 Here, you can click on the respective buttons to read the about statement, the disclaimer for LaDD, to shutdown LaDD, or read some helpful statements regarding the "Camera" or "Set Config. Vars." tabs.
 
-However, LaDD may also display some warnings to you after LaDD has boot up. For example, if there was some trouble accessing the "data" or "configuration variables" upon startup, the following windows will be displayed:
+However, LaDD may also display some warnings to you after LaDD has booted up. For example, if there was some trouble accessing the "data" or "configuration variables" upon startup, the following windows will be displayed:
 
 >![LaDD's User Interface: The "Main" Page: "Data Variables" Error Window](https://c1.staticflickr.com/5/4208/34777023134_bf03be47b4_o.png)
 >
@@ -33,6 +33,20 @@ Or, if there were some troubles in establishing an OBD- or camera-connection, th
 >![LaDD's User Interface: The "Main" Page: "Camera Connection" Error Window](https://c1.staticflickr.com/5/4034/34777023374_b6c020a2ff_o.png)
 >
 >"Camera Connection" Error Window
+
+If you want to shutdown LaDD, you have to click the "Shutdown" button on the "Main" page, because the "X" on LaDD's User Interface's window has been disabled.
+
+>? - There were two reasons for disabling the "X-out" option: one, it protects against an accidental tab from shutting-down LaDD, and two, this more formal shutdown method makes sure that all of LaDD's multiple processes are stopped correctly and safely.
+
+By clicking the "Shutdown" button, you are greeted with the following window:
+
+>![LaDD's User Interface: The "Main" Page: "Shutdown" Dialog Window](https://c1.staticflickr.com/5/4192/35442223682_b292c8099c_o.png)
+>
+>"Shutdown" Dialog Window
+
+By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doing nothing, within five seconds, the window will automatically close and keep LaDD running. Normally, the "detail" text below the main "question" header says "This message will automatically close in *5* seconds without shutting down.", but will continue to be updated to display the accurate amount of time left before the window automatically closes.
+
+### The "Camera" Page
 
 ---
 
