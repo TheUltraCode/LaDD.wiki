@@ -8,6 +8,11 @@ Some things to watch out for:
 
 ---
 
+* Part I: [How to "Use" LaDD's "main.py"]()
+* Part II: [How to Use LaDD's User Interface]()
+
+---
+
 ### How to "Use" LaDD's "main.py"
 
 While it is important to learn how to use LaDD's user interface to both successfully and effectively use LaDD, it is also important to learn about the software "heart" of LaDD, "main.py". It is this file where crucial start-up tests are done, important variables are collected, and each of the individual processes that constitute LaDD are ran. Here is the important "meat" of LaDD for reference (this excludes the GNU GPL3 License and some constants):
