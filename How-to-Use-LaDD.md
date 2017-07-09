@@ -90,6 +90,62 @@ Again, you can comment this out if you do not want to worry about such a "kill-s
 
 #### OBD- and Camera-Check
 
+Next, let us look at the OBD- and camera-check part:
+
+    OBD_connected = OBD.OBD.test_OBD_connection(shared_dict['baud_rate'])
+    camera_connected = camera.Camera.test_camera_connection()
+    #The two lines below are for testing purposes.
+    #OBD_connected = True
+    #camera_connected = True
+    if not OBD_connected or not camera_connected:
+        shared_dict['turn_off_LaDD'] = True
+
+First, the first line:
+
+    OBD_connected = OBD.OBD.test_OBD_connection(shared_dict['baud_rate'])
+
+The `'baud_rate'` configuration variable that was found in the last section is passed through to the `OBD.OBD.test_OBD_connection` to test whether or not an OBD connection can be established, and returns a boolean as a result. The same is true for `camera.Camera.test_camera_connection()`, which tests whether or not a camera connection can be established.
+
+If you want to "negate" these tests easily so that you can test LaDD without having LaDD being "killed" by the following:
+
+    if not OBD_connected or not camera_connected:
+        shared_dict['turn_off_LaDD'] = True
+
+you can comment out the follow lines:
+
+    #OBD_connected = True
+    #camera_connected = True
+
+The tests would still run, but the results they return would not be counted. You can comment out the lines where the tests are ran to save you the time from having to run them pointlessly to get to the user interface of LaDD. Just remember to un-comment them when you want to use LaDD, not test it.
+
+#### LaDD's Multiprocessing
+
+This is the final and most important part of LaDD's "main.py": the part where the multiple processes of LaDD are primed and initiated to run next to and with each other:
+
+    #For the purpose of testing individual "interfaces," you can comment out each line of code pertaining to the creation of one of the "X_obj" objects, their passing through their respective "X_process" mp.Process, etc.
+    
+    user_interface_obj = user_interface.User_Interface(shared_dict,not data_vars[0],not config_vars[0],OBD_connected,camera_connected)
+    camera_obj = camera.Camera(shared_dict,camera_resolution)
+    audio_obj = audio.Audio(shared_dict)
+    OBD_obj = OBD.OBD(shared_dict,OBD_connected)
+    
+    user_interface_process = mp.Process(target=begin_process, args=(user_interface_obj,))
+    camera_process = mp.Process(target=begin_process, args=(camera_obj,))
+    audio_process = mp.Process(target=begin_process, args=(audio_obj,))
+    OBD_process = mp.Process(target=begin_process, args=(OBD_obj,))
+    
+    user_interface_process.start()
+    camera_process.start()
+    audio_process.start()
+    OBD_process.start()
+    
+    user_interface_process.join()
+    camera_process.join()
+    audio_process.join()
+    OBD_process.join()
+
+
+
 ### How to Use LaDD's User Interface
 
 ---
