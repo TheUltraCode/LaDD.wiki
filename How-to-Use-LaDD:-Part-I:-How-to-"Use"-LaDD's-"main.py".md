@@ -178,10 +178,10 @@ As mentioned in the provided comment in this section, you can "disable" differen
 >         Runs the main camera loop that captures footage, processes it, and makes the decisions off of it of whether to warn the user and if so what for ("in_lane","out_lane","over_divider","no_lane").
 >         """
 >        
->        cap = cv2.VideoCapture(0)
->        #If you want to pull frames from an actual camera feed, pass 0 as an argument in the above "cv2.VideoCapture" object constructor. Ex: cv2.VideoCapture(0)
->        #If you want to use the provided test footage in the "test_footage" directory, pass the string "test_footage/" plus the file name of the test footage. Ex: cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
->        #Note: "WTSB_East-video3.avi" is very glitchy, as well as "WTSB_West-video1.avi."
+>         cap = cv2.VideoCapture(0)
+>         #If you want to pull frames from an actual camera feed, pass 0 as an argument in the above "cv2.VideoCapture" object constructor. Ex: cv2.VideoCapture(0)
+>         #If you want to use the provided test footage in the "test_footage" directory, pass the string "test_footage/" plus the file name of the test footage. Ex: cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
+>         #Note: "WTSB_East-video3.avi" is very glitchy, as well as "WTSB_West-video1.avi."
 >
 >There, I change the following line:
 >
