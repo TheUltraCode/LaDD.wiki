@@ -10,10 +10,23 @@ Some things to watch out for:
 
 ### How to "Use" LaDD's "main.py"
 
-While it is important to learn how to use LaDD's user interface to both successfully and effectively use LaDD, it is also important to learn about the software "heart" of LaDD, "main.py". It is this file where crucial start-up tests are done, important variables are collected, and each of the individual processes that constitute LaDD are ran. Here is the important "meat" of LaDD for reference (this excludes the GNU GPL3 License, some constants, and a pretty self-explantory necessary one-line function):
+While it is important to learn how to use LaDD's user interface to both successfully and effectively use LaDD, it is also important to learn about the software "heart" of LaDD, "main.py". It is this file where crucial start-up tests are done, important variables are collected, and each of the individual processes that constitute LaDD are ran. Here is the important "meat" of LaDD for reference (this excludes the GNU GPL3 License and some constants):
 
     import multiprocessing as mp
     from interfaces import *
+
+    def begin_process(obj):
+        """
+        "begin_process" Function:
+        
+        Actions:
+         * Initiates a separate process using what was passed as arguments to a mp.Process when the "start" method of that mp.Process is called.
+        
+        Arguments:
+         * obj [multiple types] -> An object of interfaces.user_interface.User_interface, interfaces.camera.Camera, interfaces.audio.Audio, or interfaces.OBD.OBD.
+        """
+        
+        obj.begin()
     
     if __name__ == '__main__':
         manager_obj = mp.Manager()
@@ -144,7 +157,7 @@ This is the final and most important part of LaDD's "main.py": the part where th
     audio_process.join()
     OBD_process.join()
 
-
+The first "quartet" of code creates the instances of each of LaDD's "interfaces" (camera, audio, OBD, and user interface). The second one creates a mp.Process instance for each of those objects; each Process initialization points to "begin_process". The third quartet then starts each process, and finally the fourth one "joins" them. Go to the following link on the "multiprocessing" package in the Python3 online documentation to learn more about multiprocessing ([[https://docs.python.org/3.4/library/multiprocessing.html?highlight=multiprocessing#module-multiprocessing]]).
 
 ### How to Use LaDD's User Interface
 
