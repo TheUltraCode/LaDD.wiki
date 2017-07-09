@@ -157,7 +157,55 @@ This is the final and most important part of LaDD's "main.py": the part where th
     audio_process.join()
     OBD_process.join()
 
-The first "quartet" of code creates the instances of each of LaDD's "interfaces" (camera, audio, OBD, and user interface). The second one creates a mp.Process instance for each of those objects; each Process initialization points to "begin_process". The third quartet then starts each process, and finally the fourth one "joins" them. Go to the following link on the "multiprocessing" package in the Python3 online documentation to learn more about multiprocessing ([[https://docs.python.org/3.4/library/multiprocessing.html?highlight=multiprocessing#module-multiprocessing]]).
+The first "quartet" of code creates the instances of each of LaDD's "interfaces" (camera, audio, OBD, and user interface). The second one creates a mp.Process instance for each of those objects; each Process initialization points to "begin_process". The third quartet then starts each process, and finally the fourth one "joins" them. Go to the following link on the "multiprocessing" package in the Python3 online documentation to learn more about multiprocessing ([[https://docs.python.org/3/library/multiprocessing.html?highlight=multiprocessing#module-multiprocessing]]).
+
+As mentioned in the provided comment in this section, you can "disable" different interfaces of LaDD by commenting-out each line in each quartet that pertains to a specific interface. For example, the following setup is a common one that I use for testing LaDD without the Piezo buzzer, camera, and OBD connection, which thus disables the camera, audio, and OBD interfaces:
+
+    user_interface_obj = user_interface.User_Interface(shared_dict,not data_vars[0],not config_vars[0],OBD_connected,camera_connected)
+    camera_obj = camera.Camera(shared_dict,camera_resolution)
+    #audio_obj = audio.Audio(shared_dict)
+    #OBD_obj = OBD.OBD(shared_dict,OBD_connected)
+    
+    user_interface_process = mp.Process(target=begin_process, args=(user_interface_obj,))
+    camera_process = mp.Process(target=begin_process, args=(camera_obj,))
+    #audio_process = mp.Process(target=begin_process, args=(audio_obj,))
+    #OBD_process = mp.Process(target=begin_process, args=(OBD_obj,))
+    
+    user_interface_process.start()
+    camera_process.start()
+    #audio_process.start()
+    #OBD_process.start()
+    
+    user_interface_process.join()
+    camera_process.join()
+    #audio_process.join()
+    #OBD_process.join()
+
+You may have noticed though that I have left the "camera" lines un-commented. That is because I am using test footage, and to run that test footage, I need to use the camera interface, because that is where all of the code that processes camera input is located. In order to accomplish this task, I first head over to "interfaces/camera.py", and go to the top of the "begin" method:
+
+    def begin(self):
+        """
+        Runs the main camera loop that captures footage, processes it, and makes the decisions off of it of whether to warn the user and if so what for ("in_lane","out_lane","over_divider","no_lane").
+        """
+        
+        cap = cv2.VideoCapture(0)
+        #If you want to pull frames from an actual camera feed, pass 0 as an argument in the above "cv2.VideoCapture" object constructor. Ex: cv2.VideoCapture(0)
+        #If you want to use the provided test footage in the "test_footage" directory, pass the string "test_footage/" plus the file name of the test footage. Ex: cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
+        #Note: "WTSB_East-video3.avi" is very glitchy, as well as "WTSB_West-video1.avi."
+
+There, I change the following line:
+
+    cap = cv2.VideoCapture(0)
+
+to, say, this:
+
+    cap = cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
+
+as shown in the comment following this line. This "runs through" the test footage located in the "test_footage" directory located in this repository.
+
+Again, to reiterate, you can disable whichever "interface" of LaDD of you want in "main.py" by commenting-out the lines in the "quartet of quartets" that correspond to that particular interface.
+
+Now that you know how to control LaDD via "main.py", it is now time to learn how to actually use LaDD's user interface.
 
 ### How to Use LaDD's User Interface
 
