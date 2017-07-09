@@ -181,27 +181,27 @@ As mentioned in the provided comment in this section, you can "disable" differen
     #audio_process.join()
     #OBD_process.join()
 
-You may have noticed though that I have left the "camera" lines un-commented. That is because I am using test footage, and to run that test footage, I need to use the camera interface, because that is where all of the code that processes camera input is located. In order to accomplish this task, I first head over to "interfaces/camera.py", and go to the top of the "begin" method:
-
-    def begin(self):
-        """
-        Runs the main camera loop that captures footage, processes it, and makes the decisions off of it of whether to warn the user and if so what for ("in_lane","out_lane","over_divider","no_lane").
-        """
-        
-        cap = cv2.VideoCapture(0)
-        #If you want to pull frames from an actual camera feed, pass 0 as an argument in the above "cv2.VideoCapture" object constructor. Ex: cv2.VideoCapture(0)
-        #If you want to use the provided test footage in the "test_footage" directory, pass the string "test_footage/" plus the file name of the test footage. Ex: cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
-        #Note: "WTSB_East-video3.avi" is very glitchy, as well as "WTSB_West-video1.avi."
-
-There, I change the following line:
-
-    cap = cv2.VideoCapture(0)
-
-to, say, this:
-
-    cap = cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
-
-as shown in the comment following this line. This "runs through" the test footage located in the "test_footage" directory located in this repository.
+>? - You may have noticed though that I have left the "camera" lines un-commented. That is because I am using test footage, and to run that test footage, I need to use the camera interface, because that is where all of the code that processes camera input is located. In order to accomplish this task, I first head over to "interfaces/camera.py", and go to the top of the "begin" method:
+>
+>     def begin(self):
+>         """
+>         Runs the main camera loop that captures footage, processes it, and makes the decisions off of it of whether to warn the user and if so what for ("in_lane","out_lane","over_divider","no_lane").
+>         """
+>        
+>        cap = cv2.VideoCapture(0)
+>        #If you want to pull frames from an actual camera feed, pass 0 as an argument in the above "cv2.VideoCapture" object constructor. Ex: cv2.VideoCapture(0)
+>        #If you want to use the provided test footage in the "test_footage" directory, pass the string "test_footage/" plus the file name of the test footage. Ex: cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
+>        #Note: "WTSB_East-video3.avi" is very glitchy, as well as "WTSB_West-video1.avi."
+>
+>There, I change the following line:
+>
+>     cap = cv2.VideoCapture(0)
+>
+>to, say, this:
+>
+>     cap = cv2.VideoCapture("test_footage/WTSB_West-video2.avi")
+>
+>as given as an example in the comment following this line. This "runs through" the test footage located in the file "WTSB_West-video2.avi", which in turn is located in "test_footage" directory located in this repository.
 
 Again, to reiterate, you can disable whichever "interface" of LaDD of you want in "main.py" by commenting-out the lines in the "quartet of quartets" that correspond to that particular interface.
 
