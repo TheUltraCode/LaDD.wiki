@@ -48,6 +48,58 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 ### The "Camera" Page
 
+>![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4157/35442225892_aa63c0bfb0_o.png)
+>
+>The "Camera" Page.
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://c1.staticflickr.com/5/4180/35223810200_4d50c8bddd_o.png)
+>
+>"Full Frame" Selected
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://c1.staticflickr.com/5/4277/35610363765_cd507edf85_o.png)
+>
+>"Region of Interest Frame" Selected
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://c1.staticflickr.com/5/4231/35442224992_4743a4a09f_o.png)
+>
+>"Show Both Rows for Warping" Selected
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://c1.staticflickr.com/5/4045/35610363605_de7c2c5949_o.png)
+>
+>"Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed
+
+
+
+>![LaDD's User Interface: The "Camera" Page]()
+>
+>
+
+
+
+>![LaDD's User Interface: The "Camera" Page]()
+>
+>
+
+
+
+>![LaDD's User Interface: The "Camera" Page]()
+>
+>
+
+
+
+>![LaDD's User Interface: The "Camera" Page]()
+>
+>
+
 ---
 
 Previous: [Part I: How to "Use" LaDD's "main.py"](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-I:-How-to-%22Use%22-LaDD's-%22main.py%22)
