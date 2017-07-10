@@ -108,6 +108,34 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 ### The "Warning" Bar
 
+>![LaDD's User Interface: The "Warning" Bar: No Warning](https://c1.staticflickr.com/5/4170/35442223482_3f3f98af8d_o.png)
+>
+>No Warning
+
+
+
+>![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://c1.staticflickr.com/5/4183/35442223552_d279d73ae8_o.png)
+>
+>"Nothing Detected" Warning
+
+
+
+>![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://c1.staticflickr.com/5/4281/35223810370_41756926ea_o.png)
+>
+>"Crossed a Lane" Warning
+
+
+
+>![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://c1.staticflickr.com/5/4065/35223810460_d5de7e11a2_o.png)
+>
+>"Crossed the Divider" Warning
+
+
+
+>![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://c1.staticflickr.com/5/4258/35442226602_36baa60afa_o.png)
+>
+>"Below 30 mph" Warning
+
 ---
 
 Previous: [Part I: How to "Use" LaDD's "main.py"](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-I:-How-to-%22Use%22-LaDD's-%22main.py%22)
