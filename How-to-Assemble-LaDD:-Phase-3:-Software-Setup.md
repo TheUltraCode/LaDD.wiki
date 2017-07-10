@@ -71,9 +71,9 @@ After opening "config.txt", scroll down to the bottom of the file, then enter th
     dtparam=spi=on
     dtparam=i2c1=on
     dtparam=i2c_arm=on
-    dtoverlay=pitft35r,rotate=90,speed=42000000,fps=20
+    dtoverlay=pitft35r,rotate=270,speed=42000000,fps=20
 
-After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the Terminal, especially ones requiring `sudo` permissions). For reference, I have provided the file that is on the original LaDD's Raspberry Pi 3 under the "example_files" directory in this repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option needs to be set to 270, as it is in our Pi's. If you want more info on the different options, refer to the Adafruit page.
+After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the Terminal, especially ones requiring `sudo` permissions). For reference, I have provided the file that is on the original LaDD's Raspberry Pi 3 under the "example_files" directory in this repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option *needs* to be set to 270. If you want more info on the different options, refer to the Adafruit page.
 
 Next, we are going to edit the "modules.conf" file in the "/etc/modules" directory. Still in the Terminal, open the file like before:
 
@@ -89,15 +89,13 @@ Then, copy the "99-calibration(etc).conf" into the "/etc/X11/xorg.conf.d" direct
 
 >? - The "(...)" parts of all of those files in the "example_files" directory were added by me to designate under which root directory they are located in; in essence, they were to help me and you to correctly refer to each file, but interfere with the "function" of each file, so if you want to use any of the files under "example_files", remove the "(...)" part from their names. You may have already noticed too that I entered on the line that begins with "#Path: " in each of the files to designate where I have pulled them from the original LaDD's Pi).
 
->? - If you have looked at the "99-calibration(etc).conf" file I have provided and the one that the Adafruit tutorial wanted you to create, you may have noticed that the 'Option "Calibration"' are different, with the numbers 3800 and 3900 switched. The reason why they have switched places is to insure the proper setup of the touchscreen under the configuration that I am providing you with.
-
 This next part is just to provide the tools if you want to calibrate the touchscreen personally later if the current calibration is not up to snuff with you. Skip all the way to the bottom of the Adafruit page and click the "Resistive Touchscreen Manual Install & Calibration" button or go to this link ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate]]). Go ahead and run in the Terminal the following:
 
     sudo apt-get install evtest tslib libts-bin
 
 The rest of the page after the part that tells you to run the above line tells you how to use the provided tools.
 
->! - After running the tools, make sure that in the "99-calibration.conf" file from earlier, which is the file that the tools edit, that the numbers following 'Option "Calibration"' are in the following "AAAA BBB CCC DDDD" order (the letters just representing numbers; they are just for illustrative purposes; do not actually set "Option "Calibration" " to that!). If you do not, it could screw up the "rotation" of the touchscreen that we have previously set.
+>! - After running the tools, make sure that in the "99-calibration.conf" file from earlier, which is the file that the tools edit, that the "InvertX" and "InvertY" options are set to "1". If you do not, it could screw up the "rotation" of the touchscreen that we have previously set.
 
 Okay, we are now done with Adafruit's tutorials, but we are not done yet! You can read the other parts of them if you want. Note, though, that that they were oddly enough meant for their other touchscreen's for the Raspberry Pi 1 (I think), and that they were doing them mostly remotely on a Windows computer via a "console cable connection" using PuTTY. In short, you can look at the tutorials, but most of the things they state to do are just not necessary in our instance. However, the "HELP! (FAQ)" page in the provided "list" of links is useful if you encounter problems with your touchscreen.
 
