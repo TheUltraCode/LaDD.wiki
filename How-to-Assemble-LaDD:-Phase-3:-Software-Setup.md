@@ -75,11 +75,17 @@ After opening "config.txt", scroll down to the bottom of the file, then enter th
 
 After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the Terminal, especially ones requiring `sudo` permissions). For reference, I have provided the file that is on the original LaDD's Raspberry Pi 3 under the "example_files" directory in this repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option *needs* to be set to 270. If you want more info on the different options, refer to the Adafruit page.
 
-Next, we are going to edit the "modules.conf" file in the "/etc/modules" directory. Still in the Terminal, open the file like before:
+Next, we are going to edit the "modules" file in the "/etc/" directory. Still in the Terminal, open the file like before:
 
     sudo leafpad /etc/modules
 
-Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera. Refer to the "modules(etc).conf" file in this repository's "example_files" directory to see what you need to have in your "modules.conf" file. The "i2c-dev" line in mine I have no idea what that sets up, but if you do not have it already in your own file, I do not think it will hurt to put it in there after the lines that start with "#" (which designate "comments"). Next, you *must* add "bcm2835-v4l2" on the next line below it, which enables support for the Pi Camera at least with OpenCV, to my knowledge, and after that the "stmpe_ts" line for the touchscreen.
+Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera. At the bottom of the file, add the following lines if not already there:
+
+    i2c-dev
+    bcm2835-v4l2
+    stmpe_ts
+
+I believe "i2c-dev" has something to do with the touchscreen, although I do not remember how it made its way into my "modules" file. "bcm2835-v4l2" enables support for the Pi Camera *at least* with OpenCV, to my knowledge, and after that "stmpe_ts" is for the touchscreen. You may refer to the "modules(etc)" file in this repository's "example_files" directory to see if your "modules" file stacks up with mine.
 
 Next, we are going to need to place "99-calibration(etc).conf" file that is located in this repository's "example_files" directory that I have provided. In the Terminal, execute the following:
 
