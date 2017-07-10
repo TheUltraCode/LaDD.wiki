@@ -78,27 +78,27 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 
 
->![LaDD's User Interface: The "Camera" Page]()
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4165/35442224562_f4c4317059_o.png)
 >
+>"Warped ROI Frame" Selected
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4140/35442224422_0e89ba51ba_o.png)
 >
+>"Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed
 
 
 
->![LaDD's User Interface: The "Camera" Page]()
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://c1.staticflickr.com/5/4188/35610363985_f8e7d2c76e_o.png)
 >
+>"Processed ROI Frame" Selected"
+
+
+
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4002/35442225282_30deccf5cc_o.png)
 >
-
-
-
->![LaDD's User Interface: The "Camera" Page]()
->
->
-
-
-
->![LaDD's User Interface: The "Camera" Page]()
->
->
+>"Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed
 
 ---
 
