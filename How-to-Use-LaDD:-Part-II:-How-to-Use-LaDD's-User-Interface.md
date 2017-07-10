@@ -100,6 +100,14 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 >
 >"Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed
 
+### The "Set Config. Vars." Page
+
+>![LaDD's User Interface: The "Set Config. Vars." Page](https://c1.staticflickr.com/5/4271/35223809160_d826be1021_o.png)
+>
+>The "Set Config. Vars." Page
+
+### The "Warning" Bar
+
 ---
 
 Previous: [Part I: How to "Use" LaDD's "main.py"](https://github.com/TheUltraCode/LaDD/wiki/How-to-Use-LaDD:-Part-I:-How-to-%22Use%22-LaDD's-%22main.py%22)
