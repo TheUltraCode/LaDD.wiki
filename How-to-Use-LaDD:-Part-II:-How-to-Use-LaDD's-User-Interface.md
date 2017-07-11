@@ -80,7 +80,7 @@ There is an additional "feature" that is tied to this frame, though. You should 
 >
 >"Show Both Rows for Warping" Selected
 
->? - The red line is not applied to the *actual* "Region of Interest Frame" that resides in "camera.py", it is instead applied to a copy of the frame, and it is that copy is displayed.
+>? - The red lines are not applied to the *actual* "Region of Interest Frame" that resides in "camera.py", they are instead applied to a copy of the frame, and it is that copy is displayed.
 
 These lines will move as the value in the "First Row for Warping"'s spinbox's value is changed, as demonstrated in the below picture. Notice the difference in location of the red lines between the above and below pictures because of the different values in the "First Row for Warping" spinbox.
 
@@ -90,11 +90,15 @@ These lines will move as the value in the "First Row for Warping"'s spinbox's va
 
 This feature is meant to illustrate to the user which two rows of the "Region of Interest Frame" are being used to create the "Warped ROI Frame".
 
+>? - While the "height" of the "Region of Interest Frame" image is 60 pixels, the "First Row for Warping" spinbox has a max value of 59. Why is that? Well, the "First Row for Warping"'s value represents the lower-valued row, and then 1 is added to that value to get the other row. For example, if the "First Row for Warping" is set to 32, then a red line is drawn at row 32 *and* at row 33 (32+1).
+
+Next up, the next frame available for selection is the "Warped ROI Frame". This is produced by gray-scaling the "Region of Interest Frame", applying a binary threshold to it, then taking those two rows denoted by those "Show BOth Rows for Warping" red lines mentioned above and using them to perform a "warped perspective" transformation on them, in short. It is at this stage that the in-the-process-being-processed image has almost achieved "Processed ROI Frame" state, but is just two steps shy.
+
 >![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4165/35442224562_f4c4317059_o.png)
 >
 >"Warped ROI Frame" Selected
 
-
+Depending on the "brightness" conditions, you 
 
 >![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4140/35442224422_0e89ba51ba_o.png)
 >
