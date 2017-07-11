@@ -46,23 +46,33 @@ By clicking the "Shutdown" button, you are greeted with the following window:
 
 By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doing nothing, within five seconds, the window will automatically close and keep LaDD running. Normally, the "detail" text below the main "question" header says "This message will automatically close in *5* seconds without shutting down.", but will continue to be updated to display the accurate amount of time left before the window automatically closes.
 
+>? - You can with this window "X-out" of it and things will still work as expected, but is it not easier to hit the larger-sized "No" button?
+
 ### The "Camera" Page
+
+By clicking the "Camera" tab, you will be "re-directed" to the "Camera" page. This is where live camera footage (or test footage) is displayed, as well as the resulting images at different parts of the process where they are being "processed" into the final "Processed ROI (Region of Interest) Frame", which is used by LaDD's lane-detection software to determine whether or not you are in-lane, you crossed a lane, crossed a divider, or there is nothing being detected at all.
 
 >![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4157/35442225892_aa63c0bfb0_o.png)
 >
 >The "Camera" Page.
 
+This is also where you can edit in real-time the "data variables" (being "binary threshold value (lower end)" and "first row for warping") that have been pulled from "data.csv" to affect the resulting images at different stages of the processing (more on that below). When LaDD is "shutdown", whatever values for the data variables that are currently in their respective spinboxes are "saved", written back to "data.csv" to be read latter on when LaDD is started-up again.
 
+Okay, moving on to the different "frames" that can be selected from within the combobox labeled "Frame Type from Camera Feed:", the first one (which is the one displayed first upon start-up by default) is "Full Frame".
 
 >![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://c1.staticflickr.com/5/4180/35223810200_4d50c8bddd_o.png)
 >
 >"Full Frame" Selected
 
+This displays the raw, full-resolution captured image from the footage source (whether that be from a camera or test footage). This is not that important of an image, but it is a nice to know where the camera pulling the image is facing!
 
+The next frame option that can be selected is the "Region of Interest Frame". This frame is obtained by cutting out of the "Full Frame" the "region of interest", which is located in the center of "Full Frame". This "ROI" should mostly only show the road in front of the vehicle, with a sliver of the vehicle's hood or slivers of the side of the road acceptable. This image will undergo a series of transformations to obtain the "Processed ROI Frame".
 
 >![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://c1.staticflickr.com/5/4277/35610363765_cd507edf85_o.png)
 >
 >"Region of Interest Frame" Selected
+
+Look at this frame when you are positioning LaDD's camera in, I would suggest, an empty part of a parking lot. Make sure that the camera is as "level" as possible, that the camera is in the center of the car (equidistant from either sides of the car), and that is shows as little as "non-road" as possible.
 
 
 
