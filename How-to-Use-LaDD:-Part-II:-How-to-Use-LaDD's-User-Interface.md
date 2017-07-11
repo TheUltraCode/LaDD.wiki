@@ -1,6 +1,6 @@
 ## How to Use LaDD's Use Interface
 
-Moving on, we will learn here how to navigate and use the user interface of LaDD through screenshots and accompanying explanations.
+Moving on, we will learn here how to navigate and use the user interface of LaDD through screenshots and accompanying explanations. Again, like in the previous part, I will not go in-depth on how each and everything works, but instead give a sense of how something works. If you want a more in-depth explanation, go to "A Technical Breakdown of LaDD" later on in this wiki.
 
 >? - Note: whenever I use either "tab" or "page", they are mostly interchangeable. However, "tab" more so denotes the physical tab to select which "page" to display.
 
@@ -74,19 +74,21 @@ The next frame option that can be selected is the "Region of Interest Frame". Th
 
 Look at this frame when you are positioning LaDD's camera in, I would suggest, an empty part of a parking lot. Make sure that the camera is as "level" as possible, that the camera is in the center of the car (equidistant from either sides of the car), and that is shows as little as "non-road" as possible.
 
-
+There is an additional "feature" that is tied to this frame, though. You should see near the bottom-left of the page the "Show Both Rows for Warping" checkbox. By clicking it, a red line will appear on the image that shows which *two* rows are being designated to be warped into the "Warped ROI Frame".
 
 >![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://c1.staticflickr.com/5/4231/35442224992_4743a4a09f_o.png)
 >
 >"Show Both Rows for Warping" Selected
 
+>? - The red line is not applied to the *actual* "Region of Interest Frame" that resides in "camera.py", it is instead applied to a copy of the frame, and it is that copy is displayed.
 
+These lines will move as the value in the "First Row for Warping"'s spinbox's value is changed, as demonstrated in the below picture. Notice the difference in location of the red lines between the above and below pictures because of the different values in the "First Row for Warping" spinbox.
 
 >![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://c1.staticflickr.com/5/4045/35610363605_de7c2c5949_o.png)
 >
 >"Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed
 
-
+This feature is meant to illustrate to the user which two rows of the "Region of Interest Frame" are being used to create the "Warped ROI Frame".
 
 >![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4165/35442224562_f4c4317059_o.png)
 >
