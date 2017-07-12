@@ -92,29 +92,43 @@ This feature is meant to illustrate to the user which two rows of the "Region of
 
 >? - While the "height" of the "Region of Interest Frame" image is 60 pixels, the "First Row for Warping" spinbox has a max value of 59. Why is that? Well, the "First Row for Warping"'s value represents the lower-valued row, and then 1 is added to that value to get the other row. For example, if the "First Row for Warping" is set to 32, then a red line is drawn at row 32 *and* at row 33 (32+1).
 
-Next up, the next frame available for selection is the "Warped ROI Frame". This is produced by gray-scaling the "Region of Interest Frame", applying a binary threshold to it, then taking those two rows denoted by those "Show BOth Rows for Warping" red lines mentioned above and using them to perform a "warped perspective" transformation on them, in short. It is at this stage that the in-the-process-being-processed image has almost achieved "Processed ROI Frame" state, but is just two steps shy.
+Next up, the next frame available for selection is the "Warped ROI Frame". This is produced by gray-scaling the "Region of Interest Frame", applying a binary threshold to it, then taking those two rows denoted by those "Show Both Rows for Warping" red lines mentioned above and using them to perform a "warped perspective" transformation on them, in short. It is at this stage that the in-the-process-being-processed image has almost achieved "Processed ROI Frame" state, but is just two steps shy.
 
 >![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4165/35442224562_f4c4317059_o.png)
 >
 >"Warped ROI Frame" Selected
 
-Depending on the "brightness" conditions, you 
+Just like you can control which rows are to be warped in the "Region of Interest Frame" with the "First Row for Warping" spinbox, you can also control the binary threshold applied to the "Warped ROI Frame" with the "Binrepresents theary Threshold Value (Lower End)". As the name suggests, the value is a gray-scale value between 0 and 255 that anything below it considered "black", and anything equal to or above is "white". By editing this value, you are changing the resulting image produced by the binary threshold step, resulting either in an image with more "white" or more "black".
+
+This feature is most useful for adapting to the different brightness conditions on the road. If you notice that your "Warped ROI Frame" looks something like this:
 
 >![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4140/35442224422_0e89ba51ba_o.png)
 >
 >"Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed
 
+where there is no discernible "lane lines", then it is most likely that your "Binary Threshold Value" is too low. Likewise, if your "Warped ROI Frame" is too black and also has no discernible lane lines, then it is most likely that your "Binary Threshold Value" is too high. You want to edit your "Binary Threshold Value" until lane lines are consistently discernible, "stable" in other words.
 
+The final frame for selection is the "Processed ROI Frame", the final product of all the image processing steps that a raw frame undergoes. "Processed ROI Frame" is produced from "Warped ROI Frame" by apply Canny edge detection, then Probabilistic Hough Lines to detect the endpoints of those "lines" (i.e. the edges found from Canny edge detection), then all of that extensive set of logic and calculations to determine what lines are what and where the vehicle is in respect to them, and finally the results of all of those tests (i.e. what lines are regular lane lines, what form the divider, what would be the position of the car, etc.) are drawn onto the image that had Canny edge detection applied to it, with green lines represent bona fide lane lines, blue lines representing the lane lines that "form" the lane, orange lines the *entire* divider, and red lines the estimated sides of the vehicle.
 
 >![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://c1.staticflickr.com/5/4188/35610363985_f8e7d2c76e_o.png)
 >
 >"Processed ROI Frame" Selected"
 
+>? - Note that the orange lines are displayed when the *entire* divider is in view. If only parts of it are present, then only the green lines will be present.
 
+Obviously, you want to see a resulting image such as the one above. However, if you see something like the one here below:
 
 >![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4002/35442225282_30deccf5cc_o.png)
 >
 >"Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed
+
+then check your data variables' values (i.e. "First Row for Warping" and "Binary Threshold Value") to make sure that they are optimal.
+
+However, such poor "Processed ROI Frame" images, and for that matter "Warped ROI Frame" images, may be a result instead of things present in the camera's view, such as crosswalk lines, in-road concrete sections, or the road itself if it is curved significantly.
+
+>! - In some of the test footage, you will notice such a screwed-up "Warped/Processed ROI Frame" when the test vehicle goes around the traffic circle. It is both the curved lines and the in-road sections of concrete that throw-off LaDD. Currently, this is one of the biggest limitations of LaDD's vision, and personally I have no idea how to overcome this.
+
+That is all that the "Camera" page has to offer. It is the most powerful part of the user interface, and also the most important. When testing and using LaDD, you will use this page the most often.
 
 ### The "Set Config. Vars." Page
 
