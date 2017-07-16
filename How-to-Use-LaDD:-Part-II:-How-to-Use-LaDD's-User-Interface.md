@@ -190,7 +190,9 @@ The final warning that can be displayed is the "Below 30 mph" warning:
 
 This is also accompanied by a long 1 beep warning from the Piezo buzzer when this warning is made and when this is un-made.
 
->? - To make LaDD run when is it most necessary (not, for example, in a parking lot), there exists 48 kph (≈30 mph) minimum speed limit to "allow" for t
+>? - To allow LaDD to determine where your vehicle is in relation to a lane (if one is present) when is it most necessary (not, for example, in a parking lot), there exists 48 kph (≈30 mph) minimum speed limit to "activate" LaDD. Whenever you go below 48 kph, LaDD will warn you that you are below 48 kph using the above "Below 30 mph" warning and its accompanying audio warning, and therefore LaDD will wait to tell about its results, like whether you have crossed a lane, the divider, etc., until you again reach 48 kph or a faster speed. When you do reach a speed greater than or equal to 48 kph, LaDD will remove the warning above but still make that specific audio warning to tell you that LaDD has been "reactivated", and therefore will tell you its results.
+
+Now that you are familiar with LaDD's user interface, you can now truly use LaDD! If you want a more in-depth explanation of each and every part of LaDD's software, then head over to the "A Technical Breakdown of LaDD" section latter in this wiki.
 
 ---
 
