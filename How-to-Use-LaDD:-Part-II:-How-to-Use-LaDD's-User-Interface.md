@@ -150,33 +150,47 @@ However, if for some reason you are using a keyboard, the only "acceptable chara
 
 ### The "Warning" Bar
 
+Besides the different "pages", there is one, separate part inside LaDD's user interface, which is the "Warning" bar. This sliver of a section of the user interface is used to display both warnings and messages that are of great importance to the user. It is made up of two parts: a place for displaying text, and a frame which changes color based on the warning trying to be conveyed. There are different warnings that the warning bar can display.
+
+First, there is the "No Warning" state, which, as its name suggests, means that there is nothing to tell the user about:
+
 >![LaDD's User Interface: The "Warning" Bar: No Warning](https://c1.staticflickr.com/5/4170/35442223482_3f3f98af8d_o.png)
 >
 >No Warning
 
-
+Next, there is the "Nothing Detected" warning, characterized by the blue frame:
 
 >![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://c1.staticflickr.com/5/4183/35442223552_d279d73ae8_o.png)
 >
 >"Nothing Detected" Warning
 
+Again, as the name suggests, means that *no* lines can be detected from the camera footage. This is not something to be too worried about, but just make sure that you as the driver are still on the road and/or are where you want to be.
 
+The next two are both very important and share the red frame.
+
+There is the "Crossed a Lane" warning, which means you have crossed a lane:
 
 >![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://c1.staticflickr.com/5/4281/35223810370_41756926ea_o.png)
 >
 >"Crossed a Lane" Warning
 
-
+and there is the "Crossed the Divider" warning:
 
 >![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://c1.staticflickr.com/5/4065/35223810460_d5de7e11a2_o.png)
 >
 >"Crossed the Divider" Warning
 
+These "visual" warnings that are part of the user interface are also accompanied by the same 3 short-beep warning from the Piezo buzzer control by "audio.py".
 
+The final warning that can be displayed is the "Below 30 mph" warning:
 
 >![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://c1.staticflickr.com/5/4258/35442226602_36baa60afa_o.png)
 >
 >"Below 30 mph" Warning
+
+This is also accompanied by a long 1 beep warning from the Piezo buzzer when this warning is made and when this is un-made.
+
+>? - To make LaDD run when is it most necessary (not, for example, in a parking lot), there exists 48 kph (≈30 mph) minimum speed limit to "allow" for t
 
 ---
 
