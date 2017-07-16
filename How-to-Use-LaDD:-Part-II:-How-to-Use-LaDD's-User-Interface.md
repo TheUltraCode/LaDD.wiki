@@ -50,7 +50,7 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 ### The "Camera" Page
 
-By clicking the "Camera" tab, you will be "re-directed" to the "Camera" page. This is where live camera footage (or test footage) is displayed, as well as the resulting images at different parts of the process where they are being "processed" into the final "Processed ROI (Region of Interest) Frame", which is used by LaDD's lane-detection software to determine whether or not you are in-lane, you crossed a lane, crossed a divider, or there is nothing being detected at all.
+By clicking the "Camera" tab, you will be redirected to the "Camera" page. This is where live camera footage (or test footage) is displayed, as well as the resulting images at different parts of the process where they are being "processed" into the final "Processed ROI (Region of Interest) Frame", which is used by LaDD's lane-detection software to determine whether or not you are in-lane, you crossed a lane, crossed a divider, or there is nothing being detected at all.
 
 >![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4157/35442225892_aa63c0bfb0_o.png)
 >
@@ -132,9 +132,21 @@ That is all that the "Camera" page has to offer. It is the most powerful part of
 
 ### The "Set Config. Vars." Page
 
+Finally, by clicking the "Set Config. Vars." ("Set Configuration Variables") tab, you will be redirected to the "Set Config. Vars." page, the last page that a user can access in the user interface. It is here that you find out the value of a "configuration variable" at startup time of LaDD, and change the value of those configuration variables.
+
 >![LaDD's User Interface: The "Set Config. Vars." Page](https://c1.staticflickr.com/5/4271/35223809160_d826be1021_o.png)
 >
 >The "Set Config. Vars." Page
+
+This page is very easy to use. You can select which configuration variable to deal with via the combobox. By hitting the enter key (⏎) (technically called a "carriage return" key) with the entry field empty, the value of the selected configuration variable being used that was read from "configure.csv" at startup time is displayed above the entry field.
+
+>? - If you do change the value of a configuration variable in this page, the value being displayed via the method above will not be updated to the new value until LaDD is restarted. This allows you to revert to the original value if you mistakenly do change the value of one of the configuration variables. It is also meant to show that the value of the configuration variables loaded at the startup time of LaDD are used until LaDD is restarted, emphasizing the fact that these variables are not meant to be changed in-use of LaDD.
+
+If you do enter something into the entry field using the number keys below it and hit the enter key, it will write the new value of the configuration variable to "configure.csv", but it will not change the value of that configuration variable inside LaDD. The values of the configuration variables are read from "configure.csv" by LaDD only at startup time, so it will not re-read "configure.csv" or just change the values of those configuration values inside LaDD while LaDD is running. There are three reasons for this. One, it is not safe if you accidentally mess with one of the variables to potentially render one of LaDD's features useless, whether that be the OBD connection or the part of the lane detection software that determines where your vehicle is within a lane. Two, it is not safe to try to input these values *while driving*; now, it is not that safe to change the values of the data variables in the "Camera" page either, but *I think* it is a little easier to change the values of the data variables in the "Camera" page than it is to enter new values for the configuration variables in the "Set Config. Vars." page. Three, as mentioned above in the "?" blockquote, if you do accidentally change the value of one the configuration variables, you can find out the original value and re-enter it to undo your mistake.
+
+If you enter something that is considered "unacceptable", LaDD will tell you so with a little message above the entry field and *not* sumbit that new value to "configure.csv". Now, there are only two realistic "unacceptable" value that you can enter using LaDD *without* a keyboard attached to LaDD's Raspberry Pi. One, you can enter ".": Python cannot convert "." into a float or integer, so you are required to provide a number either before or after the ".". Two, you can enter multiple "."'s, which obviously numbers cannot have two decimal places, so one of the "." need to be removed. You can hit the "⌫" key to "backspace" whatever you have already inputted into the field.
+
+However, if for some reason you are using a keyboard, the only "acceptable characters" are numerical characters "0"-"9" and ".". Anything else will raise an error as well.
 
 ### The "Warning" Bar
 
