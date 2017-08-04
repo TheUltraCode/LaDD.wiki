@@ -52,7 +52,7 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 By clicking the "Camera" tab, you will be redirected to the "Camera" page. This is where live camera footage (or test footage) is displayed, as well as the resulting images at different parts of the process where they are being "processed" into the final "Processed ROI (Region of Interest) Frame", which is used by LaDD's lane-detection software to determine whether or not you are in-lane, you crossed a lane, crossed a divider, or there is nothing being detected at all.
 
->![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4157/35442225892_aa63c0bfb0_o.png)
+>![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4421/36358822205_dd49905755_o.png)
 >
 >The "Camera" Page.
 
@@ -60,7 +60,7 @@ This is also where you can edit in real-time the "data variables" (being "binary
 
 Okay, moving on to the different "frames" that can be selected from within the combobox labeled "Frame Type from Camera Feed:", the first one (which is the one displayed first upon start-up by default) is "Full Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://c1.staticflickr.com/5/4180/35223810200_4d50c8bddd_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://c1.staticflickr.com/5/4389/35523255784_4961a5d94b_o.png)
 >
 >"Full Frame" Selected
 
@@ -68,7 +68,7 @@ This displays the raw, full-resolution captured image from the footage source (w
 
 The next frame option that can be selected is the "Region of Interest Frame". This frame is obtained by cutting out of the "Full Frame" the "region of interest", which is located in the center of "Full Frame". This "ROI" should mostly only show the road in front of the vehicle, with a sliver of the vehicle's hood or slivers of the side of the road acceptable. This image will undergo a series of transformations to obtain the "Processed ROI Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://c1.staticflickr.com/5/4277/35610363765_cd507edf85_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://c1.staticflickr.com/5/4368/35523256174_8e5199e747_o.png)
 >
 >"Region of Interest Frame" Selected
 
@@ -76,7 +76,7 @@ Look at this frame when you are positioning LaDD's camera in, I would suggest, a
 
 There is an additional "feature" that is tied to this frame, though. You should see near the bottom-left of the page the "Show Both Rows for Warping" checkbox. By clicking it, a red line will appear on the image that shows which *two* rows are being designated to be warped into the "Warped ROI Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://c1.staticflickr.com/5/4231/35442224992_4743a4a09f_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://c1.staticflickr.com/5/4335/35523256334_3364efedde_o.png)
 >
 >"Show Both Rows for Warping" Selected
 
@@ -84,7 +84,7 @@ There is an additional "feature" that is tied to this frame, though. You should 
 
 These lines will move as the value in the "First Row for Warping"'s spinbox's value is changed, as demonstrated in the below picture. Notice the difference in location of the red lines between the above and below pictures because of the different values in the "First Row for Warping" spinbox.
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://c1.staticflickr.com/5/4045/35610363605_de7c2c5949_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://c1.staticflickr.com/5/4364/35523256544_28823f940a_o.png)
 >
 >"Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed
 
@@ -94,7 +94,7 @@ This feature is meant to illustrate to the user which two rows of the "Region of
 
 Next up, the next frame available for selection is the "Warped ROI Frame". This is produced by gray-scaling the "Region of Interest Frame", applying a binary threshold to it, then taking those two rows denoted by those "Show Both Rows for Warping" red lines mentioned above and using them to perform a "warped perspective" transformation on them, in short. It is at this stage that the in-the-process-being-processed image has almost achieved "Processed ROI Frame" state, but is just two steps shy.
 
->![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4165/35442224562_f4c4317059_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4370/35550409293_7e0fc24376_o.png)
 >
 >"Warped ROI Frame" Selected
 
@@ -102,7 +102,7 @@ Just like you can control which rows are to be warped in the "Region of Interest
 
 This feature is most useful for adapting to the different brightness conditions on the road. If you notice that your "Warped ROI Frame" looks something like this:
 
->![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4140/35442224422_0e89ba51ba_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4389/35523256634_fc6cb14555_o.png)
 >
 >"Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed
 
@@ -110,7 +110,7 @@ where there is no discernible "lane lines", then it is most likely that your "Bi
 
 The final frame for selection is the "Processed ROI Frame", the final product of all the image processing steps that a raw frame undergoes. "Processed ROI Frame" is produced from "Warped ROI Frame" by apply Canny edge detection, then Probabilistic Hough Lines to detect the endpoints of those "lines" (i.e. the edges found from Canny edge detection), then all of that extensive set of logic and calculations to determine what lines are what and where the vehicle is in respect to them, and finally the results of all of those tests (i.e. what lines are regular lane lines, what form the divider, what would be the position of the car, etc.) are drawn onto the image that had Canny edge detection applied to it, with green lines represent bona fide lane lines, blue lines representing the lane lines that "form" the lane, orange lines the *entire* divider, and red lines the estimated sides of the vehicle.
 
->![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://c1.staticflickr.com/5/4188/35610363985_f8e7d2c76e_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://c1.staticflickr.com/5/4391/35523255894_1cd7020bd7_o.png)
 >
 >"Processed ROI Frame" Selected"
 
@@ -118,7 +118,7 @@ The final frame for selection is the "Processed ROI Frame", the final product of
 
 Obviously, you want to see a resulting image such as the one above. However, if you see something like the one here below:
 
->![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4002/35442225282_30deccf5cc_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4338/35523256064_ab9a993f25_o.png)
 >
 >"Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed
 
@@ -134,7 +134,7 @@ That is all that the "Camera" page has to offer. It is the most powerful part of
 
 Finally, by clicking the "Set Config. Vars." ("Set Configuration Variables") tab, you will be redirected to the "Set Config. Vars." page, the last page that a user can access in the user interface. It is here that you find out the value of a "configuration variable" at startup time of LaDD, and change the value of those configuration variables.
 
->![LaDD's User Interface: The "Set Config. Vars." Page](https://c1.staticflickr.com/5/4271/35223809160_d826be1021_o.png)
+>![LaDD's User Interface: The "Set Config. Vars." Page](https://c1.staticflickr.com/5/4377/36358823935_166d3c27a0_o.png)
 >
 >The "Set Config. Vars." Page
 
