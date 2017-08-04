@@ -154,13 +154,13 @@ Besides the different "pages", there is one, separate part inside LaDD's user in
 
 First, there is the "No Warning" state, which, as its name suggests, means that there is nothing to tell the user about:
 
->![LaDD's User Interface: The "Warning" Bar: No Warning](https://c1.staticflickr.com/5/4170/35442223482_3f3f98af8d_o.png)
+>![LaDD's User Interface: The "Warning" Bar: No Warning](https://c1.staticflickr.com/5/4436/36358823515_7c074ee0a2_o.png)
 >
 >No Warning
 
 Next, there is the "Nothing Detected" warning, characterized by the blue frame:
 
->![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://c1.staticflickr.com/5/4183/35442223552_d279d73ae8_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://c1.staticflickr.com/5/4418/36358823425_3bc306f0de_o.png)
 >
 >"Nothing Detected" Warning
 
@@ -170,13 +170,13 @@ The next two are both very important and share the red frame.
 
 There is the "Crossed a Lane" warning, which means you have crossed a lane:
 
->![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://c1.staticflickr.com/5/4281/35223810370_41756926ea_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://c1.staticflickr.com/5/4388/36358822085_1a35f228ec_o.png)
 >
 >"Crossed a Lane" Warning
 
 and there is the "Crossed the Divider" warning:
 
->![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://c1.staticflickr.com/5/4065/35223810460_d5de7e11a2_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://c1.staticflickr.com/5/4399/36358822005_79a87590aa_o.png)
 >
 >"Crossed the Divider" Warning
 
@@ -184,7 +184,7 @@ These "visual" warnings that are part of the user interface are also accompanied
 
 The final warning that can be displayed is the "Below 30 mph" warning:
 
->![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://c1.staticflickr.com/5/4258/35442226602_36baa60afa_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://c1.staticflickr.com/5/4437/36358821895_1efb75e843_o.png)
 >
 >"Below 30 mph" Warning
 
