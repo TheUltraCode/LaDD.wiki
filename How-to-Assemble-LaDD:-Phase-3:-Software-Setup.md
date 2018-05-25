@@ -50,17 +50,16 @@ This step will allow for the Adafruit Touchscreen to work on the Raspberry Pi 3.
 
 >! - Warning: to make this as painless as possible, do **NOT** restart the Raspberry Pi until I say so. Doing so may make this process a *bit* more difficult than it needs to be.
 
-To set-up the Adafruit touchscreen, just follow the easy guide that they provide here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2]]).
+To set-up the Adafruit touchscreen, just follow the easy guide that they provide here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2]]). I would just suggest setting up the "PiTFT as [an] HDMI Mirror" - I cannot tell any difference between that and setting up the "PiTFT as [a] Raw Framebuffer Device," though, so I guess it doesn't really matter; as long as you do not set up the "PiTFT as [a] Text Console," then you should be good.
 
-If you wish to do further tweaking to your touchscreen, you can follow instructions to do just that here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate]]).
+If you wish to do further tweaking to the calibration of your touchscreen, you can follow instructions to do just that here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate]]).
 
 Next, we are going to edit the "modules" file in the "/etc/" directory. Open a Terminal and run the following:
 
     sudo leafpad /etc/modules
 
-At the bottom of the file, add the following lines if not already there:
+At the bottom of the file, add the following line if not already there:
 
-    i2c-dev
     bcm2835-v4l2
 
 "i2c-dev" deals with the workings of the touchscreen, while "bcm2835-v4l2" enables support for the Pi Camera. You may refer to the "modules(etc)" file in this repository's "example_files" directory to see if your "modules" file stacks up with mine.
@@ -75,12 +74,18 @@ With the touchscreen behind us, we can move on to, as the name of this step says
 
 This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
 
+>! - **BEWARE! Before you run "build_and_install_OpenCV.sh", because of the line "make -j4" line in the file, do the following:**
+>![Configure Your Swap Space Size Before Compiling to 1024MB](https://c1.staticflickr.com/1/882/42292278762_a7084a4f3a_o.png)
+>
+>**Then after you run "build_and_install_OpenCV.sh", do the opposite:**
+>![Configure Your Swap Space Size After Compiling Back to 100MB](https://c2.staticflickr.com/2/1728/42292278712_4c22c5c083_o.png)
+>
+>*Screenshots taken from [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]*.
+
 >? - Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compiled and installed, you can just run "update_OpenCV_source_code.sh" in the Terminal, then run "build_and_install_OpenCV.sh".
 
->? - When you get to running the file "build_and_install_OpenCV.sh", I have it run just the "make" command without the "-j 4" flag option, because when I tried to run "-j4" (that is exactly how I was told to type in according to a tutorial that I used to compile and install OpenCV on my Pi), it would produce errors, so instead of trying to leverage all four cores the Pi has to offer, I just ran "make" utilizing one of the Pi's core. I believe how you should type the flag option is "-j 4", not "-j4", but I have not tried it. If you want to try to speed up the build process of OpenCV from multiple hours using just the "make" command without the "-j" flag option to an hour or two, then open up the "build_and_install_OpenCV.sh" file and add " -j *number-of-cores-you-want-to-use-(e.g.-4)*" after "make" on the same line. Again, run this file in a Terminal window, so you can see any errors if they do arise.
-
 The tutorials that I used to help me make these files are as follows:
-* [[http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/]]
+* [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]
 * [[http://pklab.net/index.php?lang=EN&id=392]]
 
 The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found" by the Python3 interpreter, not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the following:
@@ -95,7 +100,7 @@ as the latter removes packages that the package manager "thinks" are not being u
 
 ### Step 5: Installing Additional Packages
 
-This step will make sure that other packages LaDD uses that were not already installed in the previous step are installed. First, we need to update the version of "pyserial". This is extremely crucial for the "obd" package that we are going to install soon to work. First, uninstall the apt-get repository's one by running the following:
+This step will make sure that other packages LaDD uses that were not already installed in the previous steps are installed. First, we need to update the version of `pyserial`. This is extremely crucial for the `obd` package that we are going to install soon to work. First, uninstall the apt-get repository's one by running the following:
 
     sudo apt-get purge python3-serial
 
@@ -103,15 +108,15 @@ Then, install the pip3 version:
 
     sudo pip3 install pyserial
 
-Next, install "obd":
+Next, install `obd`:
 
     sudo pip3 install obd
 
-Moving onto the last package of importance: Pillow. It is a fork of the PIL (Python Image Library) that is constantly updated and is not depreciated. First, we need to uninstall the apt-get repository's one:
+Moving onto the last package of importance: `Pillow`. It is a fork of the `PIL` (Python Image Library) that is constantly updated and is not depreciated. First, we need to uninstall the apt-get repository's one:
 
     sudo apt-get purge python3-pil
 
->! - Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of Pillow (python-sense-emu, python-sense-hat, python3-sense-emu, python3-sense-hat, sense-emu-tools, sense-hat). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if at any time python3-pil is reinstalled over pip3's Pillow, the latter will be in essence "overwritten", and whenever you "import" Pillow in Python3, you are using apt-get's version.
+>! - Note: by doing this, the follow packages will have "no other option but to be removed" by apt-get, because they must be tied to the apt-get version of `Pillow` (`python-sense-emu`, `python-sense-hat`, `python3-sense-emu`, `python3-sense-hat`, `sense-emu-tools`, `sense-hat`). These however, will not be necessary to LaDD at all, although without these packages, I believe any "HAT" for the Raspberry Pi 3 will not work. Also note that if at any time `python3-pil` is reinstalled over pip3's `Pillow`, the latter will be in essence "overwritten", and whenever you "import" `Pillow` in Python3, you are using apt-get's version.
 
 Finally, we install the pip3 version:
 
