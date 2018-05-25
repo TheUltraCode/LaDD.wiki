@@ -42,9 +42,7 @@ To update your clone, just navigate to the LaDD directory via the Terminal, and 
 
     git pull master
 
-### Step 3: Setting up the Adafruit Touchscreen and Doing the Additional and Lengthy Yet Required Setup
-
-#### Step 3A: Initial Setup Following an Adafruit Tutorial
+### Step 3: Setting up the Adafruit Touchscreen
 
 >! - If you begin this step, make sure you complete it before doing anything else with your Raspberry Pi 3.
 
@@ -52,72 +50,22 @@ This step will allow for the Adafruit Touchscreen to work on the Raspberry Pi 3.
 
 >! - Warning: to make this as painless as possible, do **NOT** restart the Raspberry Pi until I say so. Doing so may make this process a *bit* more difficult than it needs to be.
 
-I will be pulling most of the steps provided below from this tutorial provided by Adafruit itself ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/detailed-install]]) (this website can also be navigated to by going over to the touchscreen's product page on Adafruit's website and clicking on that hyperlinked text that goes along the lines of "We've created a custom kernel package based...", and then, after navigating to that hyperlinked page, clicking on the "Detailed Installation" link on the side "list" of links). This link is where the beginning of the instructions to do the manual installation of the specialized kernel are located. In an effort to make this tutorial easier (in the sense of not having me refer you to look and their page, then back at this, and back at their's, etc.), I will copy much of what they have on their page that we will be using onto this page. I will refer to this page and the ones following it somewhat still, though, so open it up in a new tab to have it ready.
+To set-up the Adafruit touchscreen, just follow the easy guide that they provide here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install-2]]).
 
-First, we are going to need to get access to Adafruit's special touchscreen kernel. Run the follow commands one after the other in a Terminal window:
+If you wish to do further tweaking to your touchscreen, you can follow instructions to do just that here ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate]]).
 
-    curl -SLs https://apt.adafruit.com/add-pin | sudo bash
-    sudo apt-get install raspberrypi-bootloader
-
-Next, we are going to edit Raspbian's "/boot/config.txt" file. Still in the Terminal, run the following to open the file:
-
-    sudo leafpad /boot/config.txt
-
-After opening "config.txt", scroll down to the bottom of the file, then enter the lines of text provided below:
-
-    [pi1]
-    device_tree=bcm2708-rpi-b-plus.dtb
-    [pi2]
-    device_tree=bcm2709-rpi-2-b.dtb
-    [all]
-    dtparam=spi=on
-    dtparam=i2c1=on
-    dtparam=i2c_arm=on
-    dtoverlay=pitft35r,rotate=270,speed=42000000,fps=20
-
-After finishing, save, then close the file by going under "File" then "Exit" instead of "X-iting" the window (this is, I would say, *the* proper way to close text and other files opened from the Terminal, especially ones requiring `sudo` permissions). For reference, I have provided the file that is on the original LaDD's Raspberry Pi 3 under the "example_files" directory in this repository ("config(boot).conf") that you have already cloned to your Pi. This next part is important: While the "speed" and "fps" options do not matter (they are of personal choice; whatever value you choose is up to you), the "rotate" option *needs* to be set to 270. If you want more info on the different options, refer to the Adafruit page.
-
-Next, we are going to edit the "modules" file in the "/etc/" directory. Still in the Terminal, open the file like before:
+Next, we are going to edit the "modules" file in the "/etc/" directory. Open a Terminal and run the following:
 
     sudo leafpad /etc/modules
 
-Now, we are going to kill two birds with one stone: We are going to both add lines for the touchscreen *and* the Pi Camera. At the bottom of the file, add the following lines if not already there:
+At the bottom of the file, add the following lines if not already there:
 
     i2c-dev
     bcm2835-v4l2
-    stmpe_ts
 
-I believe "i2c-dev" has something to do with the touchscreen, although I do not remember how it made its way into my "modules" file. "bcm2835-v4l2" enables support for the Pi Camera *at least* with OpenCV, to my knowledge, and after that "stmpe_ts" is for the touchscreen. You may refer to the "modules(etc)" file in this repository's "example_files" directory to see if your "modules" file stacks up with mine.
-
-Next, we are going to need to place "99-calibration(etc).conf" file that is located in this repository's "example_files" directory that I have provided. In the Terminal, execute the following:
-
-    sudo mkdir /etc/X11/xorg.conf.d
-
-Then, copy the "99-calibration(etc).conf" into the "/etc/X11/xorg.conf.d" directory you just created (if it was not already created), and finally rename it to "99-calibration.conf".
+"i2c-dev" deals with the workings of the touchscreen, while "bcm2835-v4l2" enables support for the Pi Camera. You may refer to the "modules(etc)" file in this repository's "example_files" directory to see if your "modules" file stacks up with mine.
 
 >? - The "(...)" parts of all of those files in the "example_files" directory were added by me to designate under which root directory they are located in; in essence, they were to help me and you to correctly refer to each file, but interfere with the "function" of each file, so if you want to use any of the files under "example_files", remove the "(...)" part from their names. You may have already noticed too that I entered on the line that begins with "#Path: " in each of the files to designate where I have pulled them from the original LaDD's Pi).
-
-This next part is just to provide the tools if you want to calibrate the touchscreen personally later if the current calibration is not up to snuff with you. Skip all the way to the bottom of the Adafruit page and click the "Resistive Touchscreen Manual Install & Calibration" button or go to this link ([[https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/touchscreen-install-and-calibrate]]). Go ahead and run in the Terminal the following:
-
-    sudo apt-get install evtest tslib libts-bin
-
-The rest of the page after the part that tells you to run the above line tells you how to use the provided tools.
-
->! - After running the tools, make sure that in the "99-calibration.conf" file from earlier, which is the file that the tools edit, that the "InvertX" and "InvertY" options are set to "1". If you do not, it could screw up the "rotation" of the touchscreen that we have previously set.
-
-Okay, we are now done with Adafruit's tutorials, but we are not done yet! You can read the other parts of them if you want. Note, though, that that they were oddly enough meant for their other touchscreen's for the Raspberry Pi 1 (I think), and that they were doing them mostly remotely on a Windows computer via a "console cable connection" using PuTTY. In short, you can look at the tutorials, but most of the things they state to do are just not necessary in our instance. However, the "HELP! (FAQ)" page in the provided "list" of links is useful if you encounter problems with your touchscreen.
-
-There are just three more things left to do (in regards to the touchscreen), so hang on!
-
-#### Step 3B: Working with Important Files That Affect the Touchscreen
-
-First, navigate to the "/usr/share/X11/xorg.conf.d/" directory in the file explorer on the Pi. There should be a "40-libinput.conf" file. Either rename it to "40-libinput.conf.old" (as I have as shown under "example_files") and, if you really want, move it to, say, your profile directory ("/home/*whatever-your-user's-name-is*/"), or, a more serious action to take (I would *not* suggest this), just delete the file. This file overrides other files that enables the touchscreen on boot time, so you *must* somehow disable or delete this file. You will also need to take a similar action with "99-fbturbo.conf" located in the same directory. This file prevents easy switching between an HDMI monitor and the touchscreen, as will be explained below.
-
-Second, copy into "/usr/share/X11/xorg.conf.d/" "99-fbdev(usr).conf" from the "example_files" directory in this repository, and rename it to "99-fbdev.conf". *Then*, navigate to the "/etc/X11/xorg.conf.d/" directory, if it exists (and if not, create it), and copy into it the similarly-named "99-fbdev(etc).conf" from the "example_files" directory, and rename it to "99-fdev.conf". These file gives you the ability to switch between having the Raspberry Pi 3 displaying, well, anything either on the display hooked up to its HDMI port (controlled by "/usr/share/X11/xorg.conf.d/99-fbdev.conf"), or on the Adafruit touchscreen (controlled by "/usr/share/X11/xorg.conf.d/99-fbdev.conf"). When "/usr/share/X11/xorg.conf.d/99-fbdev.conf" exists as such when the Raspberry Pi 3 is booting, nothing is displayed on the touchscreen even as it still takes input and instead everything is displayed on the connected HDMI display, effectively making the touchscreen a touchpad. If "/usr/share/X11/xorg.conf.d/99-fbdev.conf" does not exist as "/usr/share/X11/xorg.conf.d/99-fbdev.conf" (and instead as "99-fbdev.conf.old", for example) when the Pi is booting, then the Pi turns to "/etc/X11/xorg.conf.d/99-fbdev.conf" for determining where to output its visual display and everything is displayed on the touchscreen, except only the booting screens being displayed on the HDMI display if there is one.
-
-Third and finally, we are going to take advantage of the properties of each of the files with a simple script that I have already created. Copy "change_display.sh" from the "setup_files_for_LaDD" directory in this repository onto your desktop. What this script does is rename the "/usr/share/X11/xorg.conf.d/99-fbdev.conf" file to "99-fbdev.conf.old" if it is currently named "99-fbdev.conf", or rename it to "99-fbdev.conf" if it is currently named "99-fbdev.conf.old", and then displays a message in a Terminal window (if you choose to "Execute [It] in Terminal" when you double-click it) stating which display, upon reboot, that will display anything. Note that as of now, when you reboot the Pi for *all* of these changes (so many of them!) to take effect that you have just made, visual output is still routed to the connected HDMI port, so you do not need to run this file now (it might not even work; see below in the next paragraph for a possible explanation). Whenever you want to take the Pi and assemble and use LaDD with it, run this file beforehand, and vice-versa.
-
-And ***NOW*** reboot the Pi. I believe everything should work as I expect to work, with the touchscreen kernel in place, and the touchscreen functioning. To truly test the touchscreen, run "change_display.sh", reboot, and try using the touchscreen. If it is not working as expected, run "change_display.sh" *with your mouse*, reboot, and edit the "99-calibration.conf"'s 'Option "Calibration"' and "/boot/config.txt"'s "rotate" option until things work as expected, although, with what I have made you do, I hope you do not have to do this.
 
 ### Step 4: Downloading, Compiling, and Installing OpenCV
 
