@@ -62,9 +62,7 @@ At the bottom of the file, add the following line if not already there:
 
     bcm2835-v4l2
 
-"i2c-dev" deals with the workings of the touchscreen, while "bcm2835-v4l2" enables support for the Pi Camera. You may refer to the "modules(etc)" file in this repository's "example_files" directory to see if your "modules" file stacks up with mine.
-
->? - The "(...)" parts of all of those files in the "example_files" directory were added by me to designate under which root directory they are located in; in essence, they were to help me and you to correctly refer to each file, but interfere with the "function" of each file, so if you want to use any of the files under "example_files", remove the "(...)" part from their names. You may have already noticed too that I entered on the line that begins with "#Path: " in each of the files to designate where I have pulled them from the original LaDD's Pi).
+"i2c-dev" deals with the workings of the touchscreen, while "bcm2835-v4l2" enables support for the Pi Camera. You may refer to the "modules(etc)" file in this repository's "setup_files_for_LaDD" directory to see if your "modules" file stacks up with mine.
 
 ### Step 4: Downloading, Compiling, and Installing OpenCV
 
