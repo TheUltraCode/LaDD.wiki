@@ -1,6 +1,6 @@
-## Software Setup
-
 >? - This part of the tutorial on "How to Assemble LaDD" has been updated following the release of Raspbian Stretch.
+
+## Software Setup
 
 Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase.
 
