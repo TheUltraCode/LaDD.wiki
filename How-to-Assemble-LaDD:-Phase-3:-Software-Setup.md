@@ -88,7 +88,7 @@ The tutorials that I used to help me make these files are as follows:
 * [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]
 * [[http://pklab.net/index.php?lang=EN&id=392]]
 
-The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building (version 3.X.X-dev) are "found" by the Python3 interpreter, not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the following:
+The latter one mentions as a first step to remove the OpenCV libraries (version 2.4.X) that the Raspberry Pi 3 come with. You do not need to do this, as the OpenCV libraries that we are building are "found" by the Python3 interpreter, not the ones that are already come pre-installed. If you do want to get rid of them anyhow, just run the following:
 
     sudo apt-get remove libopencv*
 
