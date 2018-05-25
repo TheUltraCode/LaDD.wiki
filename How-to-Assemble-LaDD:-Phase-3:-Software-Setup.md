@@ -1,5 +1,7 @@
 ## Software Setup
 
+>? - This part of the tutorial on "How to Assemble LaDD" has been updated following the release of Raspbian Stretch.
+
 Now moving on to getting LaDD's software up and running. Make sure you set enough time to complete this entire phase.
 
 >? - Whenever I refer to "this repository", I am referring to the clone of this repository that you will have made.
@@ -8,11 +10,11 @@ Now moving on to getting LaDD's software up and running. Make sure you set enoug
 
 For LaDD, we decided to use the Raspberry Pi Foundation's official OS, Raspbian, so the entire software setup phase is centered around this Linux distribution.
 
->! - You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup, nor that LaDD with will as it is intended to (although there is a pretty good chance it could). Do **NOT** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
+>! - You could use other Linux distributions built for the Raspberry Pi 3, but I cannot guarantee that you will be able to setup LaDD as it is currently meant to be setup or get it to work as it is intended to. Do **NOT** use the Windows 10 IOT Core "distribution," as this entire project is centered around Linux!
 
-Depending on how you want to install Raspbian, there's the beginner friendly NOOBS installation image ([[https://www.raspberrypi.org/downloads/noobs/]]) and the plain Raspbian image ([[https://www.raspberrypi.org/downloads/raspbian/]]). For this project, I would highly recommend either the regular NOOBS image (which I believe is the same as the Raspbian PIXEL image) or the regular Raspbian PIXEL image itself, as they provide the complete Raspbian OS with plenty of both necessary and extra tools and software that should make setting up LaDD easier, without having to worry about installing them. I am unsure of what the Raspbian Lite image leaves out exactly, and the NOOBS Lite image makes it so you have to pull a Raspbian image from the Internet, as it does not come with one, making installation of Raspbian a bit more complicated.
+Depending on how you want to install Raspbian, there's the beginner friendly NOOBS installation image ([[https://www.raspberrypi.org/downloads/noobs/]]) and the plain Raspbian image ([[https://www.raspberrypi.org/downloads/raspbian/]]). For this project, I would highly recommend either the regular NOOBS image (which I believe is the same as the Raspbian PIXEL image) or the regular Raspbian PIXEL image itself, as they provide the complete Raspbian OS with plenty of both necessary and extra tools and software that should make setting up LaDD easier, without having to worry about installing them. The Raspbian Lite image comes without a GUI, and the NOOBS Lite image makes it so you have to pull a Raspbian image from the Internet, as it does not come with one, making installation of Raspbian more complicated.
 
-Here is a helpful guide on preparing the SD card you have bought for LaDD for the installation process and how to install Raspbian on it ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
+Here is a helpful guide on preparing the SD card you have bought to install Raspbian on ([[https://www.raspberrypi.org/learning/software-guide/quickstart/]]).
 
 After you have completed the installation phase and you have booted onto the Raspbian desktop, I would highly suggest you update your Raspbian image. To do so, open a "Terminal" window and enter the following:
 
@@ -40,7 +42,7 @@ To update your clone, just navigate to the LaDD directory via the Terminal, and 
 
     git pull master
 
-### Step 3: Installing the Adafruit-Touchscreen-Compatible Kernel and Doing the Additional and Lengthy Yet Required Setup
+### Step 3: Setting up the Adafruit Touchscreen and Doing the Additional and Lengthy Yet Required Setup
 
 #### Step 3A: Initial Setup Following an Adafruit Tutorial
 
