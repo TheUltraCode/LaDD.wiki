@@ -128,12 +128,6 @@ That's it. All packages used by LaDD have now been installed.
 
 This step will provide an easy way for you the user to run LaDD's software when you are using the touchscreen. I have provided an executable script named "run_LaDD.sh" in the "setup_files_for_LaDD" directory that, when ran, starts up LaDD's software (the code from this repository). Copy this file to the desktop, open it up in a text editor of your choice, and on the first line after "cd ", provide the path to the directory of this repository's "root" where "main.py" is located (i.e. "~/LaDD", if you did as I instructed). Save the file, then whenever you want to run LaDD, run it, but this time, I would suggest just clicking the "Execute" option, to not have that Terminal window popping up, as there is no need for it. Any thing that LaDD would want to tell you should be displayed by the user interface of LaDD, not via text printed to a Terminal.
 
-### Step 7 (Bonus): Automatically Setting Num Lock on Your Keyboard When You Boot the Raspberry Pi 3
-
-This step is unnecessary, but a nice feature to enable to have if you like to not have to hit the Num Lock button on your keypad on or not on your keyboard. You can find instructions on how to enable this feature in the "setting_up_numlock_at_boot.txt" file under "setup_files_for_LaDD".
-
->? - This feature was deemed necessary earlier in the PA Governors STEM Challenge (the competition that spawned LaDD) before regionals when we originally planned to use a USB keypad and a 20x4 Adafruit monochrome character LCD screen for the user-interface/user-input, but with the inclusion of the Adafruit touchscreen, those other parts were not required any more and this feature not required anymore.
-
 And that is it for the "Software Setup" phase. Congratualtions for making it this far! There is one more phase before LaDD is complete and fully operationaly.
 
 ---
