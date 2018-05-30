@@ -80,7 +80,7 @@ This will allow you to see if there are any errors that result when you execute 
 >
 >*Screenshots taken from [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]*.
 
->? - Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compiled and installed, you can just run "update_OpenCV_source_code.sh" in the Terminal, then run "build_and_install_OpenCV.sh".
+>? - Note that the OpenCV source code is being pulled from its GitHub's master branch when "get_OpenCV_source_code.sh" is ran. If you later want to download an updated version of OpenCV's source code to re-compile and installe, you can just run "update_OpenCV_source_code.sh" in the Terminal, then run "build_and_install_OpenCV.sh".
 
 The tutorials that I used to help me make these files are as follows:
 * [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]
