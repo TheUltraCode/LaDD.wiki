@@ -1,12 +1,12 @@
 ## Acquiring the Required Hardware
 
 LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are thus for the Raspberry Pi 3. Here is a list of all of the parts that allow you to use the Raspberry Pi 3 effectively, if at all, that "make up" LaDD's hardware, as well as the *strongly* suggested accessories to use LaDD, with links to the product pages' URLs (if deemed necessary):
-* Raspberry Pi 3 Model B
+* Raspberry Pi 3 Model B (or newer)
 * Micro SD card (for the Raspberry Pi 3) (minimum requirement = ~8 GB; suggested maximum = 16 GB)
-* Raspberry Pi Camera V2
+* Raspberry Pi Camera V2 (or newer)
 * Adafruit Raspberry Pi Camera Board Case with 1/4" Tripod Mount ([[https://www.adafruit.com/product/3253]])
 * Adafruit Flex Cable for Raspberry Pi Camera - 24" / 610mm (used to replace the smaller one that comes with the Raspberry Pi Camera V2) ([[https://www.adafruit.com/product/1731]])
-* Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]])
+* Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]]) (or newer)
 * Piezo buzzer
 * 2.5-4" Pair of electrical wires (plastic/rubber-insulated copper wire, etc.)
 * A dedicated wire stripper (or something that will work just as well)
