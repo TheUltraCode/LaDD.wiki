@@ -6,7 +6,7 @@ LaDD was designed around a Raspberry Pi 3, so most of the parts listed below are
 * Raspberry Pi Camera V2 (or newer)
 * Adafruit Raspberry Pi Camera Board Case with 1/4" Tripod Mount ([[https://www.adafruit.com/product/3253]])
 * Adafruit Flex Cable for Raspberry Pi Camera - 24" / 610mm (used to replace the smaller one that comes with the Raspberry Pi Camera V2) ([[https://www.adafruit.com/product/1731]])
-* Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]]) (or newer)
+* Adafruit PiTFT Plus Assembled 480x320 3.5" TFT + Touchscreen ([[https://www.adafruit.com/product/2441]])
 * Piezo buzzer
 * 2.5-4" Pair of electrical wires (plastic/rubber-insulated copper wire, etc.)
 * A dedicated wire stripper (or something that will work just as well)
