@@ -73,10 +73,10 @@ With the touchscreen behind us, we can move on to, as the name of this step says
 This will allow you to see if there are any errors that result when you execute the files, which will then allow you to troubleshoot them. You can go ahead and open up the ".sh" files in a text editor of your choice to see what they are doing when you execute them.
 
 >! - **BEWARE! Before you run "build_and_install_OpenCV.sh", because of the line "make -j4" line in the file, do the following:**
->![Configure Your Swap Space Size Before Compiling to 1024MB](https://c1.staticflickr.com/1/882/42292278762_a7084a4f3a_o.png)
+>![Configure Your Swap Space Size Before Compiling to 1024MB](https://i.imgur.com/7O06KGZ.png)
 >
 >**Then after you run "build_and_install_OpenCV.sh", do the opposite:**
->![Configure Your Swap Space Size After Compiling Back to 100MB](https://c2.staticflickr.com/2/1728/42292278712_4c22c5c083_o.png)
+>![Configure Your Swap Space Size After Compiling Back to 100MB](https://i.imgur.com/uGj9lao.png)
 >
 >*Screenshots taken from [[https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/]]*.
 
