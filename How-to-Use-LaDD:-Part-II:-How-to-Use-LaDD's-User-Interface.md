@@ -8,7 +8,7 @@ Moving on, we will learn here how to navigate and use the user interface of LaDD
 
 When you run LaDD, you will first be greeted with the "Main" page of LaDD's user interface:
 
->![LaDD's User Interface: The "Main" Page](https://c1.staticflickr.com/5/4390/35550409423_6471e8e160_o.png)
+>![LaDD's User Interface: The "Main" Page](https://i.imgur.com/j9UNsHa.png)
 >
 >The "Main" Page.
 
@@ -16,21 +16,21 @@ Here, you can click on the respective buttons to read the about statement, the d
 
 However, LaDD may also display some warnings to you after LaDD has booted up. For example, if there was some trouble accessing the "data" or "configuration variables" upon startup, the following windows will be displayed:
 
->![LaDD's User Interface: The "Main" Page: "Data Variables" Error Window](https://c1.staticflickr.com/5/4371/36222077581_3441ea78f4_o.png)
+>![LaDD's User Interface: The "Main" Page: "Data Variables" Error Window](https://i.imgur.com/hUDYZol.png)
 >
 >"Data Variables" Error Window
 
->![LaDD's User Interface: The "Main" Page: "Configuration Variables" Error Window](https://c1.staticflickr.com/5/4385/36358823175_783fa15372_o.png)
+>![LaDD's User Interface: The "Main" Page: "Configuration Variables" Error Window](https://i.imgur.com/5c1Sz0K.png)
 >
 >"Configuration Variables" Error Window
 
 Or, if there were some troubles in establishing an OBD- or camera-connection, the following windows will be displayed:
 
->![LaDD's User Interface: The "Main" Page: "OBD Connection" Error Window](https://c1.staticflickr.com/5/4383/36222077741_e1c5174563_o.png)
+>![LaDD's User Interface: The "Main" Page: "OBD Connection" Error Window](https://i.imgur.com/dG66HV5.png)
 >
 >"OBD Connection" Error Window
 
->![LaDD's User Interface: The "Main" Page: "Camera Connection" Error Window](https://c1.staticflickr.com/5/4372/36222077321_c963ccb337_o.png)
+>![LaDD's User Interface: The "Main" Page: "Camera Connection" Error Window](https://i.imgur.com/Nky5fkJ.png)
 >
 >"Camera Connection" Error Window
 
@@ -40,7 +40,7 @@ If you want to shutdown LaDD, you have to click the "Shutdown" button on the "Ma
 
 By clicking the "Shutdown" button, you are greeted with the following window:
 
->![LaDD's User Interface: The "Main" Page: "Shutdown" Dialog Window](https://c1.staticflickr.com/5/4335/36358823335_4371daacbf_o.png)
+>![LaDD's User Interface: The "Main" Page: "Shutdown" Dialog Window](https://i.imgur.com/pj4PX3M.png)
 >
 >"Shutdown" Dialog Window
 
@@ -52,7 +52,7 @@ By selecting "Yes", LaDD is closed. By selecting "No", LaDD is kept open. By doi
 
 By clicking the "Camera" tab, you will be redirected to the "Camera" page. This is where live camera footage (or test footage) is displayed, as well as the resulting images at different parts of the process where they are being "processed" into the final "Processed ROI (Region of Interest) Frame", which is used by LaDD's lane-detection software to determine whether or not you are in-lane, you crossed a lane, crossed a divider, or there is nothing being detected at all.
 
->![LaDD's User Interface: The "Camera" Page](https://c1.staticflickr.com/5/4421/36358822205_dd49905755_o.png)
+>![LaDD's User Interface: The "Camera" Page](https://i.imgur.com/IZYtKfW.png)
 >
 >The "Camera" Page.
 
@@ -60,7 +60,7 @@ This is also where you can edit in real-time the "data variables" (being "binary
 
 Okay, moving on to the different "frames" that can be selected from within the combobox labeled "Frame Type from Camera Feed:", the first one (which is the one displayed first upon start-up by default) is "Full Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://c1.staticflickr.com/5/4389/35523255784_4961a5d94b_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Full Frame" Selected](https://i.imgur.com/Eo5f8Ej.png)
 >
 >"Full Frame" Selected
 
@@ -68,7 +68,7 @@ This displays the raw, full-resolution captured image from the footage source (w
 
 The next frame option that can be selected is the "Region of Interest Frame". This frame is obtained by cutting out of the "Full Frame" the "region of interest", which is located in the center of "Full Frame". This "ROI" should mostly only show the road in front of the vehicle, with a sliver of the vehicle's hood or slivers of the side of the road acceptable. This image will undergo a series of transformations to obtain the "Processed ROI Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://c1.staticflickr.com/5/4368/35523256174_8e5199e747_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected](https://i.imgur.com/KbTuT8Q.png)
 >
 >"Region of Interest Frame" Selected
 
@@ -76,7 +76,7 @@ Look at this frame when you are positioning LaDD's camera in, I would suggest, a
 
 There is an additional "feature" that is tied to this frame, though. You should see near the bottom-left of the page the "Show Both Rows for Warping" checkbox. By clicking it, a red line will appear on the image that shows which *two* rows are being designated to be warped into the "Warped ROI Frame".
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://c1.staticflickr.com/5/4335/35523256334_3364efedde_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected](https://i.imgur.com/5ZQkAzE.png)
 >
 >"Show Both Rows for Warping" Selected
 
@@ -84,7 +84,7 @@ There is an additional "feature" that is tied to this frame, though. You should 
 
 These lines will move as the value in the "First Row for Warping"'s spinbox's value is changed, as demonstrated in the below picture. Notice the difference in location of the red lines between the above and below pictures because of the different values in the "First Row for Warping" spinbox.
 
->![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://c1.staticflickr.com/5/4364/35523256544_28823f940a_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Region of Interest Frame" Selected: "Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed](https://i.imgur.com/Q8RLqNq.png)
 >
 >"Show Both Rows for Warping" Selected with "First Row for Warping"'s Value Changed
 
@@ -94,7 +94,7 @@ This feature is meant to illustrate to the user which two rows of the "Region of
 
 Next up, the next frame available for selection is the "Warped ROI Frame". This is produced by gray-scaling the "Region of Interest Frame", applying a binary threshold to it, then taking those two rows denoted by those "Show Both Rows for Warping" red lines mentioned above and using them to perform a "warped perspective" transformation on them, in short. It is at this stage that the in-the-process-being-processed image has almost achieved "Processed ROI Frame" state, but is just two steps shy.
 
->![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://c1.staticflickr.com/5/4370/35550409293_7e0fc24376_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected](https://i.imgur.com/xTUd9E1.png)
 >
 >"Warped ROI Frame" Selected
 
@@ -102,7 +102,7 @@ Just like you can control which rows are to be warped in the "Region of Interest
 
 This feature is most useful for adapting to the different brightness conditions on the road. If you notice that your "Warped ROI Frame" looks something like this:
 
->![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4389/35523256634_fc6cb14555_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed](https://i.imgur.com/QTJgIxT.png)
 >
 >"Warped ROI Frame" Selected with "Binary Threshold Value (Lower End)"'s Value Changed
 
@@ -110,7 +110,7 @@ where there is no discernible "lane lines", then it is most likely that your "Bi
 
 The final frame for selection is the "Processed ROI Frame", the final product of all the image processing steps that a raw frame undergoes. "Processed ROI Frame" is produced from "Warped ROI Frame" by apply Canny edge detection, then Probabilistic Hough Lines to detect the endpoints of those "lines" (i.e. the edges found from Canny edge detection), then all of that extensive set of logic and calculations to determine what lines are what and where the vehicle is in respect to them, and finally the results of all of those tests (i.e. what lines are regular lane lines, what form the divider, what would be the position of the car, etc.) are drawn onto the image that had Canny edge detection applied to it, with green lines represent bona fide lane lines, blue lines representing the lane lines that "form" the lane, orange lines the *entire* divider, and red lines the estimated sides of the vehicle.
 
->![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://c1.staticflickr.com/5/4391/35523255894_1cd7020bd7_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected"](https://i.imgur.com/Y5tIgkm.png)
 >
 >"Processed ROI Frame" Selected"
 
@@ -118,7 +118,7 @@ The final frame for selection is the "Processed ROI Frame", the final product of
 
 Obviously, you want to see a resulting image such as the one above. However, if you see something like the one here below:
 
->![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://c1.staticflickr.com/5/4338/35523256064_ab9a993f25_o.png)
+>![LaDD's User Interface: The "Camera" Page: "Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed](https://i.imgur.com/fpDProX.png)
 >
 >"Processed ROI Frame" Selected" with "Binary Threshold Value (Lower End)"'s Value Changed
 
@@ -134,7 +134,7 @@ That is all that the "Camera" page has to offer. It is the most powerful part of
 
 Finally, by clicking the "Set Config. Vars." ("Set Configuration Variables") tab, you will be redirected to the "Set Config. Vars." page, the last page that a user can access in the user interface. It is here that you find out the value of a "configuration variable" at startup time of LaDD, and change the value of those configuration variables.
 
->![LaDD's User Interface: The "Set Config. Vars." Page](https://c1.staticflickr.com/5/4377/36358823935_166d3c27a0_o.png)
+>![LaDD's User Interface: The "Set Config. Vars." Page](https://i.imgur.com/SM4EhfZ.png)
 >
 >The "Set Config. Vars." Page
 
@@ -154,13 +154,13 @@ Besides the different "pages", there is one, separate part inside LaDD's user in
 
 First, there is the "No Warning" state, which, as its name suggests, means that there is nothing to tell the user about:
 
->![LaDD's User Interface: The "Warning" Bar: No Warning](https://c1.staticflickr.com/5/4436/36358823515_7c074ee0a2_o.png)
+>![LaDD's User Interface: The "Warning" Bar: No Warning](https://i.imgur.com/38z6J56.png)
 >
 >No Warning
 
 Next, there is the "Nothing Detected" warning, characterized by the blue frame:
 
->![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://c1.staticflickr.com/5/4418/36358823425_3bc306f0de_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Nothing Detected" Warning](https://i.imgur.com/B0J55Z6.png)
 >
 >"Nothing Detected" Warning
 
@@ -170,13 +170,13 @@ The next two are both very important and share the red frame.
 
 There is the "Crossed a Lane" warning, which means you have crossed a lane:
 
->![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://c1.staticflickr.com/5/4388/36358822085_1a35f228ec_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Crossed a Lane" Warning](https://i.imgur.com/Lf4JhP3.png)
 >
 >"Crossed a Lane" Warning
 
 and there is the "Crossed the Divider" warning:
 
->![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://c1.staticflickr.com/5/4399/36358822005_79a87590aa_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Crossed the Divider" Warning](https://i.imgur.com/BNQHT4v.png)
 >
 >"Crossed the Divider" Warning
 
@@ -184,7 +184,7 @@ These "visual" warnings that are part of the user interface are also accompanied
 
 The final warning that can be displayed is the "Below 30 mph" warning:
 
->![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://c1.staticflickr.com/5/4437/36358821895_1efb75e843_o.png)
+>![LaDD's User Interface: The "Warning" Bar: "Below 30 mph" Warning](https://i.imgur.com/uNP8yaj.png)
 >
 >"Below 30 mph" Warning
 
