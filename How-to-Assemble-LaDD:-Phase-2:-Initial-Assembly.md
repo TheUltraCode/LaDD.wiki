@@ -16,13 +16,13 @@ Next, remove the standard-length cable from the Pi Camera V2 module if currently
 
 Okay, this step is the *most* intensive part of this hardware assembly phase of setting up LaDD. This gives LaDD the ability to provide (although limited) an audio warning to the driver using LaDD. You are going to need to break out that soldering kit and 2.5-4" pair of electrical wires. Refer to the images below to help you to assemble LaDD easily and effectively.
 
->![Raspberry Pi Model A and B: GPIO Setup - Physical Numbering](https://c1.staticflickr.com/5/4355/36190332642_ac1b3f54ac_b.jpg)
+>![Raspberry Pi Model A and B: GPIO Setup - Physical Numbering](https://i.imgur.com/g9zizdN.png)
 >
 >Physical Numbering for the GPIO Pins on the Raspberry Pi Model A and B.
 >
 >Source: https://www.raspberrypi.org/documentation/usage/gpio/
 
->![Raspberry Pi Model A and B: GPIO Setup - GPIO Numbering](https://c1.staticflickr.com/5/4383/36190332552_b2c9ec18de_b.jpg)
+>![Raspberry Pi Model A and B: GPIO Setup - GPIO Numbering](https://i.imgur.com/cl1pxer.png)
 >
 >GPIO Numbering for the GPIO Pins on the Raspberry Pi Model A and B.
 >
